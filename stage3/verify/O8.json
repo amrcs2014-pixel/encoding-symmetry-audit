@@ -1,0 +1,109 @@
+{
+  "key": "O8",
+  "text_read_url": "https://www.researchgate.net/publication/334748002_Efficient_Hybrid_Nature-Inspired_Binary_Optimizers_for_Feature_Selection",
+  "readable": true,
+  "quotes": {
+    "representation_quote": "found (section 'Binary Optimization')",
+    "decode_rule_quote": "found (Eq. 23)",
+    "fitness_quote": "found (section 'Fitness Function', sentence immediately before Eq. 26)",
+    "size_claim_quote": "found (section 'Comparison with State-of-the-Art Algorithms', on Table 12)"
+  },
+  "fields": {
+    "family": {
+      "verdict": "agree",
+      "my_value": "hybrid",
+      "evidence": "Abstract: 'hybrid metaheuristic approach using grey wolf optimizer (GWO) and whale optimization algorithm (WOA)'"
+    },
+    "representation": {
+      "verdict": "agree",
+      "my_value": "S_transfer",
+      "evidence": "Eq. 22: T = 1/(1+e^(-x)); Eq. 23-24 compare with a random number"
+    },
+    "bounds": {
+      "verdict": "agree",
+      "my_value": "not stated",
+      "evidence": "No position range given; Table 1 has no bounds row (Fig. 1 axis -6..6 is only the plot of T(x))"
+    },
+    "decode_rule": {
+      "verdict": "agree",
+      "my_value": "WOA: 1 if u < T(.), 0 if u >= T(.) (strict); GWO: 1 if rand < T(Sol) (Eq. 24), then 1 if x_d + T(Sol) >= 1 (Eq. 25)",
+      "evidence": "Eq. 22-25"
+    },
+    "polarity": {
+      "verdict": "agree",
+      "my_value": "1_selected",
+      "evidence": "'Binary Optimization': 'a feature is either selected (1) or not selected (0)'"
+    },
+    "initialisation": {
+      "verdict": "agree",
+      "my_value": "not stated",
+      "evidence": "Algorithm 1: 'Generate random population of wolves' - random, no distribution. (O6 was coded 'other' on equivalent evidence; make the two consistent.)"
+    },
+    "fitness_form": {
+      "verdict": "agree",
+      "my_value": "weighted_error_size",
+      "evidence": "Eq. 26: Fitness = eta x error + mu |v|/|Y|"
+    },
+    "alpha_beta": {
+      "verdict": "agree",
+      "my_value": "0.99, 0.01",
+      "evidence": "Table 1: 'alpha in fitness function 0.99', 'beta in fitness function 0.01' (Eq. 26 calls them eta and mu)"
+    },
+    "baseline_random_search": {
+      "verdict": "agree",
+      "my_value": "no",
+      "evidence": "Compared: bGWO, WOA, BGOA, BGSA, GA, BPSO, plus literature results"
+    },
+    "baseline_symmetric": {
+      "verdict": "agree",
+      "my_value": "yes",
+      "evidence": "Tables 10-12 include GA and BPSO"
+    },
+    "baseline_all_features": {
+      "verdict": "agree",
+      "my_value": "no",
+      "evidence": "No all-features column in Tables 5-13"
+    },
+    "baseline_filter": {
+      "verdict": "agree",
+      "my_value": "no",
+      "evidence": ""
+    },
+    "encoding_control": {
+      "verdict": "agree",
+      "my_value": "no",
+      "evidence": ""
+    },
+    "size_reported": {
+      "verdict": "agree",
+      "my_value": "yes",
+      "evidence": "Table 8 and Table 12: average number of selected features per method"
+    },
+    "size_claim": {
+      "verdict": "agree",
+      "my_value": "explicit_not_fewer",
+      "evidence": "'F test statistic supports the relative advantage of bGWO over other competitors in terms of selected features'; 'GA has obtained the best results by selecting the smallest number of features on 11 datasets'"
+    },
+    "size_attribution": {
+      "verdict": "agree",
+      "my_value": "not applicable",
+      "evidence": ""
+    },
+    "test_on_size": {
+      "verdict": "agree",
+      "my_value": "yes",
+      "evidence": "Table 8 row 'Overall ranking F-test' and Table 12 row 'F test' on selected-feature counts; text: 'F test statistic supports the relative advantage of bGWO'. Borderline: the rows are mean ranks with no p-value or significance decision, so 'no' is defensible if a rank row is not counted as a test."
+    },
+    "test_on_accuracy": {
+      "verdict": "agree",
+      "my_value": "yes",
+      "evidence": "'Wilcoxon ranksum statistical test is conducted at 5% significance level' (Table 6), discussed 'in terms of classification accuracy'"
+    },
+    "code_available": {
+      "verdict": "agree",
+      "my_value": "no",
+      "evidence": "No code link; 'implemented using Matlab'"
+    }
+  },
+  "comments": "Published version read as inline full text of the author upload on ResearchGate (26 pages; page loaded on the second attempt, first attempt returned 403). Algorithm 1 read from the page image. Four of four quotes found; all coded fields agree. test_on_size = yes rests on accepting the paper's own label 'F-test' for a mean-rank row; flag for discussion with coder 2. Paper text says 'Three different state-of-the-art FS algorithms (i.e., BGOA, BGSA, GA, and PSO)' (four are listed)."
+}

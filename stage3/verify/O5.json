@@ -1,0 +1,111 @@
+{
+  "key": "O5",
+  "text_read_url": null,
+  "readable": false,
+  "quotes": {
+    "representation_quote": "not verifiable (full text could not be read)",
+    "bounds_quote": "not verifiable (full text could not be read)",
+    "decode_rule_quote": "not verifiable (full text could not be read)",
+    "fitness_quote": "not verifiable (full text could not be read)",
+    "size_claim_quote": "not verifiable (full text could not be read)",
+    "size_attribution_quote": "not verifiable (full text could not be read)"
+  },
+  "fields": {
+    "family": {
+      "verdict": "cannot tell",
+      "my_value": null,
+      "evidence": "full text could not be read"
+    },
+    "representation": {
+      "verdict": "cannot tell",
+      "my_value": null,
+      "evidence": "full text could not be read"
+    },
+    "bounds": {
+      "verdict": "cannot tell",
+      "my_value": null,
+      "evidence": "full text could not be read"
+    },
+    "decode_rule": {
+      "verdict": "cannot tell",
+      "my_value": null,
+      "evidence": "full text could not be read"
+    },
+    "polarity": {
+      "verdict": "cannot tell",
+      "my_value": null,
+      "evidence": "full text could not be read"
+    },
+    "initialisation": {
+      "verdict": "cannot tell",
+      "my_value": null,
+      "evidence": "full text could not be read"
+    },
+    "fitness_form": {
+      "verdict": "cannot tell",
+      "my_value": null,
+      "evidence": "full text could not be read"
+    },
+    "alpha_beta": {
+      "verdict": "cannot tell",
+      "my_value": null,
+      "evidence": "full text could not be read"
+    },
+    "baseline_random_search": {
+      "verdict": "cannot tell",
+      "my_value": null,
+      "evidence": "full text could not be read"
+    },
+    "baseline_symmetric": {
+      "verdict": "cannot tell",
+      "my_value": null,
+      "evidence": "full text could not be read"
+    },
+    "baseline_all_features": {
+      "verdict": "cannot tell",
+      "my_value": null,
+      "evidence": "full text could not be read"
+    },
+    "baseline_filter": {
+      "verdict": "cannot tell",
+      "my_value": null,
+      "evidence": "full text could not be read"
+    },
+    "encoding_control": {
+      "verdict": "cannot tell",
+      "my_value": null,
+      "evidence": "full text could not be read"
+    },
+    "size_reported": {
+      "verdict": "cannot tell",
+      "my_value": null,
+      "evidence": "full text could not be read"
+    },
+    "size_claim": {
+      "verdict": "cannot tell",
+      "my_value": null,
+      "evidence": "full text could not be read"
+    },
+    "size_attribution": {
+      "verdict": "cannot tell",
+      "my_value": null,
+      "evidence": "full text could not be read"
+    },
+    "test_on_size": {
+      "verdict": "cannot tell",
+      "my_value": null,
+      "evidence": "full text could not be read"
+    },
+    "test_on_accuracy": {
+      "verdict": "cannot tell",
+      "my_value": null,
+      "evidence": "full text could not be read"
+    },
+    "code_available": {
+      "verdict": "cannot tell",
+      "my_value": null,
+      "evidence": "full text could not be read"
+    }
+  },
+  "comments": "Record not verifiable. The source_url_read (academia.edu/145758993) returned HTTP 503 ('Oops! Something went wrong on our end') on five attempts over the session, in the browser pane. The publisher copy (ieeexplore.ieee.org/document/10239158 and the ielx7 PDF) returned HTTP 420/202 to automated access, in the browser pane as well; no attempt was made to get around it. OpenAlex, Unpaywall, Semantic Scholar and Crossref list no other open copy; SciSpace has no copy; ResearchGate search showed a security check and was not pursued. Nothing in this record was checked against the paper."
+}

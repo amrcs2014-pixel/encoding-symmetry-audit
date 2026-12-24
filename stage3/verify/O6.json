@@ -1,0 +1,111 @@
+{
+  "key": "O6",
+  "text_read_url": "https://scispace.com/pdf/mbgwo-sfs-modified-binary-grey-wolf-optimizer-based-on-53vuiau1r6.pdf",
+  "readable": true,
+  "quotes": {
+    "representation_quote": "found (Sec. IV-C, sentence after Algorithm 2; actual sentence begins 'As shown in Fig. 6, the condition of Sigmoid(x) >= 0.5 is used to decide ...')",
+    "bounds_quote": "found (Table 3, row 'Search domain  [0,1]'; table is an image in the PDF, read from the rendered page)",
+    "decode_rule_quote": "found (Eq. 14)",
+    "fitness_quote": "found (Eq. 15)",
+    "size_claim_quote": "found (Sec. VI, discussion of Table 5; sentence continues 'and can get the lower classification for them')",
+    "size_attribution_quote": "found (Sec. VI, summary paragraph before VI-A; sentence ends '... the best subset of features.')"
+  },
+  "fields": {
+    "family": {
+      "verdict": "agree",
+      "my_value": "hybrid",
+      "evidence": "Abstract: 'Modified Binary GWO (MbGWO) based on Stochastic Fractal Search (SFS)'; crossover/mutation added (Sec. IV-A.2)"
+    },
+    "representation": {
+      "verdict": "agree",
+      "my_value": "threshold",
+      "evidence": "Eq. 14: '1 if Sigmoid(x) >= 0.5, 0 otherwise' - no random number, fixed cut-off"
+    },
+    "bounds": {
+      "verdict": "agree",
+      "my_value": "[0,1]",
+      "evidence": "Table 3: 'Search domain [0,1]'"
+    },
+    "decode_rule": {
+      "verdict": "agree",
+      "my_value": "1 if Sigmoid(x) >= 0.5 else 0, Sigmoid(x)=1/(1+exp(-10(x-0.5))); non-strict",
+      "evidence": "Eq. 14. Note x in Eq. 14 is itself a combination of G'alpha, Gbeta, Gdelta and G'1..G'3, not a single raw position"
+    },
+    "polarity": {
+      "verdict": "agree",
+      "my_value": "1_selected",
+      "evidence": "Sec. I: 'binary values with 1 (the feature is included) and 0 (the feature is not included)'"
+    },
+    "initialisation": {
+      "verdict": "disagree",
+      "my_value": "not stated",
+      "evidence": "Only Sec. I, about GWO in general: 'GWO starts with an initial random population of vectors'; Algorithm 2 line 1 just says 'Initialize MbGWO-SFS population'. No distribution given. Same evidence type as O8 ('Generate random population'), which was coded 'not stated'; the two records should be coded alike."
+    },
+    "fitness_form": {
+      "verdict": "agree",
+      "my_value": "weighted_error_size",
+      "evidence": "Eq. 15: Fn = h1 E(D) + h2 |s|/|f|"
+    },
+    "alpha_beta": {
+      "verdict": "agree",
+      "my_value": "0.99, 0.01",
+      "evidence": "Sec. VI: 'h1 and h2 in the fitness function are assigned to 0.99 and 0.01'; also Table 3"
+    },
+    "baseline_random_search": {
+      "verdict": "agree",
+      "my_value": "no",
+      "evidence": "Compared methods (Sec. VI, Table 5): MbGWO, bGWO-GA, bGWO-PSO, bSFS, bGWO, bPSO, bGA, bSBO, bWOA, bMVO, bFA"
+    },
+    "baseline_symmetric": {
+      "verdict": "agree",
+      "my_value": "yes",
+      "evidence": "Table 5 columns include bPSO and bGA"
+    },
+    "baseline_all_features": {
+      "verdict": "agree",
+      "my_value": "no",
+      "evidence": "No all-features column in Tables 5-7"
+    },
+    "baseline_filter": {
+      "verdict": "agree",
+      "my_value": "no",
+      "evidence": "No filter method among compared methods"
+    },
+    "encoding_control": {
+      "verdict": "agree",
+      "my_value": "no",
+      "evidence": "None described"
+    },
+    "size_reported": {
+      "verdict": "agree",
+      "my_value": "yes",
+      "evidence": "Table 5, block 'Average Select Size' per method and dataset"
+    },
+    "size_claim": {
+      "verdict": "agree",
+      "my_value": "explicit_fewer",
+      "evidence": "Sec. VI: 'The MbGWO-SFS algorithm can find the least number of channels for most of the datasets'"
+    },
+    "size_attribution": {
+      "verdict": "agree",
+      "my_value": "algorithm",
+      "evidence": "Sec. VI summary lists 'average select size of (0.4356)' then 'This is due to the high exploration and exploitation of the MbGWO-SFS'. The size paragraph itself also says the fitness function 'encourages the optimizer to choose the lower number of features' (fitness_term is a defensible second reading)."
+    },
+    "test_on_size": {
+      "verdict": "agree",
+      "my_value": "no",
+      "evidence": "No test is said to be applied to select size; Table 8 gives one p-value per dataset and competitor for unspecified 'results'"
+    },
+    "test_on_accuracy": {
+      "verdict": "cannot tell",
+      "my_value": null,
+      "evidence": "Sec. VI-A: 'determine if the results of the proposed algorithm and other algorithms have a significant difference'. Table 8 caption names no quantity. A Wilcoxon rank-sum test is reported, but the paper never says it is on error or fitness; 'yes' is an inference."
+    },
+    "code_available": {
+      "verdict": "agree",
+      "my_value": "no",
+      "evidence": "No code link in the text"
+    }
+  },
+  "comments": "Full published PDF read (IEEE Access 8:107635-107649) via the SciSpace copy; text extracted from the PDF, tables 3, 5 and 8 read from rendered page images. Six of six quotes found. Two points: (1) initialisation coded 'other' here but 'not stated' in O8 on equivalent evidence; (2) the Wilcoxon test's tested quantity is not named, so test_on_accuracy = yes is not literally supported. Sec. VI also says the dataset is split into training/validation/testing thirds while Table 3/text also mention 10-fold CV; not a coded field."
+}

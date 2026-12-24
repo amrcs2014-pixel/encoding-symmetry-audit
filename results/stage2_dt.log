@@ -1,0 +1,11 @@
+[Parallel(n_jobs=-2)]: Using backend LokyBackend with 11 concurrent workers.
+[Parallel(n_jobs=-2)]: Done  28 tasks      | elapsed:  1.1min
+[Parallel(n_jobs=-2)]: Done 178 tasks      | elapsed:  8.5min
+[Parallel(n_jobs=-2)]: Done 428 tasks      | elapsed: 19.0min
+[Parallel(n_jobs=-2)]: Done 778 tasks      | elapsed: 33.0min
+[Parallel(n_jobs=-2)]: Done 1228 tasks      | elapsed: 67.0min
+[Parallel(n_jobs=-2)]: Done 1778 tasks      | elapsed: 77.6min
+[Parallel(n_jobs=-2)]: Done 2428 tasks      | elapsed: 93.8min
+[Parallel(n_jobs=-2)]: Done 3178 tasks      | elapsed: 121.6min
+[Parallel(n_jobs=-2)]: Done 3510 out of 3510 | elapsed: 143.2min finished
+3510 runs, 8594 s -> results/stage2_runs_dt.csv

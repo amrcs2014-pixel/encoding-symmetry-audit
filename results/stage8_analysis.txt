@@ -1,0 +1,315 @@
+analyse_stage8.py:37: FutureWarning: DataFrameGroupBy.apply operated on the grouping columns. This behavior is deprecated, and in a future version of pandas the grouping columns will be excluded from the operation. Either pass `include_groups=False` to exclude the groupings or explicitly select the grouping columns after groupby to silence this warning.
+  print(c.groupby([c.dataset.isin(IDS), "algo", "gmode"]).apply(lambda x: (100 * x["size"] / x.D).mean()).unstack().round(1))
+gmode             flip  rand   std
+dataset algo                      
+False   BHHO-S1   24.1  43.7  46.5
+        HHO       43.6  45.8  35.6
+        QBHHO-Q4  59.0  42.9  18.3
+True    BHHO-S1   33.1  47.0  61.6
+        HHO       54.1  49.8  44.8
+        QBHHO-Q4  65.1  45.5  27.3
+            tag dataset      algo   n  size_gap  p_size  macro_f1_gap  p_macro_f1  fitness_gap  p_fitness
+0  ids:flip-std     cic   BHHO-S1  30   -9.4667  0.0000       -0.0114      0.0770          NaN        NaN
+1  ids:flip-std     cic       HHO  30    4.1667  0.0177        0.0061      0.4965          NaN        NaN
+2  ids:flip-std     cic  QBHHO-Q4  30   13.7000  0.0000        0.0178      0.0002          NaN        NaN
+3  ids:flip-std     ton   BHHO-S1  30  -10.5333  0.0000       -0.0001      1.0000          NaN        NaN
+4  ids:flip-std     ton       HHO  30    2.8667  0.0600        0.0041      0.4965          NaN        NaN
+5  ids:flip-std     ton  QBHHO-Q4  30   14.1667  0.0000        0.0010      1.0000          NaN        NaN
+6  ids:flip-std    unsw   BHHO-S1  30  -14.6000  0.0000        0.0226      0.0002          NaN        NaN
+7  ids:flip-std    unsw       HHO  30    4.2000  0.0501       -0.0147      0.1822          NaN        NaN
+8  ids:flip-std    unsw  QBHHO-Q4  30   18.0000  0.0000       -0.0302      0.0000          NaN        NaN
+0  ids:rand-std     cic   BHHO-S1  30   -6.9333  0.0000       -0.0127      0.0205          NaN        NaN
+1  ids:rand-std     cic       HHO  30    0.1333  0.8911        0.0051      1.0000          NaN        NaN
+2  ids:rand-std     cic  QBHHO-Q4  30    5.6667  0.0001        0.0085      0.0843          NaN        NaN
+3  ids:rand-std     ton   BHHO-S1  30   -4.3000  0.0009        0.0014      1.0000          NaN        NaN
+4  ids:rand-std     ton       HHO  30    1.8667  0.2128        0.0044      0.2836          NaN        NaN
+5  ids:rand-std     ton  QBHHO-Q4  30    7.3000  0.0000        0.0006      1.0000          NaN        NaN
+6  ids:rand-std    unsw   BHHO-S1  30   -6.4000  0.0001        0.0061      1.0000          NaN        NaN
+7  ids:rand-std    unsw       HHO  30    4.1000  0.0146       -0.0024      1.0000          NaN        NaN
+8  ids:rand-std    unsw  QBHHO-Q4  30    9.1667  0.0000       -0.0274      0.0001          NaN        NaN
+0    ids:std-RS     cic   BHHO-S1  30       NaN     NaN        0.0047      0.8681      -0.0049     0.0013
+1    ids:std-RS     cic       HHO  30       NaN     NaN       -0.0066      0.6318       0.0081     0.0004
+2    ids:std-RS     cic  QBHHO-Q4  30       NaN     NaN       -0.0074      0.2363      -0.0089     0.0009
+3    ids:std-RS     ton   BHHO-S1  30       NaN     NaN       -0.0007      0.8681      -0.0027     0.0009
+4    ids:std-RS     ton       HHO  30       NaN     NaN       -0.0051      0.1251       0.0052     0.0009
+5    ids:std-RS     ton  QBHHO-Q4  30       NaN     NaN       -0.0014      0.8681      -0.0039     0.0001
+6    ids:std-RS    unsw   BHHO-S1  30       NaN     NaN       -0.0127      0.0086      -0.0052     0.0009
+7    ids:std-RS    unsw       HHO  30       NaN     NaN       -0.0131      0.1082       0.0037     0.1403
+8    ids:std-RS    unsw  QBHHO-Q4  30       NaN     NaN        0.0151      0.0431      -0.0158     0.0000
+0  ids:cap-full     cic   BHHO-S1  30    0.4333  1.0000        0.0010      1.0000       0.0035     0.0449
+1  ids:cap-full     cic       HHO  30    0.4333  1.0000       -0.0056      0.6290       0.0029     0.8810
+2  ids:cap-full     cic  QBHHO-Q4  30    0.0333  1.0000       -0.0060      1.0000       0.0016     0.8134
+3  ids:cap-full     ton   BHHO-S1  30    1.3667  1.0000       -0.0022      0.6725       0.0009     0.0947
+4  ids:cap-full     ton       HHO  30    0.7333  1.0000       -0.0016      1.0000       0.0004     0.8810
+5  ids:cap-full     ton  QBHHO-Q4  30    0.1000  1.0000       -0.0003      1.0000       0.0016     0.0947
+6  ids:cap-full    unsw   BHHO-S1  30    2.0000  1.0000       -0.0002      1.0000       0.0020     0.4080
+7  ids:cap-full    unsw       HHO  30   -1.9333  1.0000        0.0077      1.0000      -0.0058     0.2024
+8  ids:cap-full    unsw  QBHHO-Q4  30    0.6333  1.0000       -0.0039      1.0000       0.0035     0.0947
+                            size        f1  nsize  nf1
+tag          algo                                     
+uci:cap-full BHHO-S1    1.607692 -0.001322      0    0
+             HHO       -0.720513 -0.001854      0    0
+             QBHHO-Q4  -0.087179  0.000117      0    0
+uci:flip-std BHHO-S1  -25.956410 -0.002240     13    1
+             HHO        8.753846  0.002590      1    0
+             QBHHO-Q4  49.151282 -0.010874     13    4
+uci:rand-std BHHO-S1   -4.153846 -0.001903      6    1
+             HHO       12.241026  0.001990      6    0
+             QBHHO-Q4  30.725641 -0.011650     13    4
+uci:std-RS   BHHO-S1         NaN  0.006540      0    0
+             HHO             NaN -0.003854      0    0
+             QBHHO-Q4        NaN  0.013654      0    4
+             tag     dataset      algo   n  size_gap  p_size  macro_f1_gap  p_macro_f1  fitness_gap  p_fitness
+2   uci:flip-std  arrhythmia  QBHHO-Q4  30  140.3000  0.0001       -0.1070      0.0000          NaN        NaN
+11  uci:flip-std  ionosphere  QBHHO-Q4  30   11.4000  0.0001       -0.0484      0.0048          NaN        NaN
+23  uci:flip-std     semeion  QBHHO-Q4  30  100.9333  0.0001        0.0238      0.0000          NaN        NaN
+30  uci:flip-std      splice   BHHO-S1  30  -79.6667  0.0001        0.0306      0.0016          NaN        NaN
+32  uci:flip-std      splice  QBHHO-Q4  30  138.8333  0.0001       -0.0714      0.0000          NaN        NaN
+2   uci:rand-std  arrhythmia  QBHHO-Q4  30  113.0667  0.0001       -0.0926      0.0000          NaN        NaN
+11  uci:rand-std  ionosphere  QBHHO-Q4  30    7.0667  0.0001       -0.0395      0.0071          NaN        NaN
+21  uci:rand-std     semeion   BHHO-S1  30  -66.7333  0.0001       -0.0111      0.0092          NaN        NaN
+23  uci:rand-std     semeion  QBHHO-Q4  30   28.6667  0.0001        0.0145      0.0396          NaN        NaN
+32  uci:rand-std      splice  QBHHO-Q4  30   95.7333  0.0001       -0.0632      0.0000          NaN        NaN
+2     uci:std-RS  arrhythmia  QBHHO-Q4  30       NaN     NaN        0.1030      0.0000      -0.0833     0.0000
+11    uci:std-RS  ionosphere  QBHHO-Q4  30       NaN     NaN        0.0452      0.0016      -0.0494     0.0001
+23    uci:std-RS     semeion  QBHHO-Q4  30       NaN     NaN       -0.0125      0.0137       0.0036     0.4646
+32    uci:std-RS      splice  QBHHO-Q4  30       NaN     NaN        0.0741      0.0000      -0.0808     0.0000
+                     size         macro_f1        full_f1       
+gmode                flip     std     flip    std    flip    std
+dataset algo                                                    
+cic     AOA        25.233  13.233    0.588  0.576   0.584  0.584
+        BAOA-S1    18.067  22.767    0.577  0.583   0.584  0.584
+        BAOA-S1LF  17.333  24.267    0.576  0.586   0.584  0.584
+        BHHO-S1    18.700  26.600    0.580  0.588   0.584  0.584
+        BPSO       19.200  19.433    0.589  0.590   0.584  0.584
+        DE         19.333  19.733    0.589  0.589   0.584  0.584
+        GA         20.067  19.100    0.587  0.586   0.584  0.584
+        GWO        23.733  15.700    0.587  0.586   0.584  0.584
+        HHO        26.433  22.367    0.580  0.583   0.584  0.584
+        PSO        20.200  20.067    0.582  0.584   0.584  0.584
+        QBHHO-Q4   27.200  14.800    0.589  0.580   0.584  0.584
+        RS            NaN  21.700      NaN  0.582     NaN  0.584
+        SCA        29.100  13.233    0.587  0.577   0.584  0.584
+        WOA        24.200  26.300    0.580  0.582   0.584  0.584
+        bGWO1      14.000  28.167    0.580  0.589   0.584  0.584
+        bGWO2      20.433  17.033    0.589  0.588   0.584  0.584
+ton     AOA        14.967   9.967    0.917  0.915   0.914  0.914
+        BAOA-S1    16.333  21.167    0.916  0.916   0.914  0.914
+        BAOA-S1LF  16.533  22.600    0.916  0.917   0.914  0.914
+        BHHO-S1    11.233  19.933    0.916  0.917   0.914  0.914
+        BPSO       11.733  11.633    0.918  0.918   0.914  0.914
+        DE         12.733  12.467    0.920  0.918   0.914  0.914
+        GA         11.800  11.367    0.918  0.917   0.914  0.914
+        GWO        16.800  10.267    0.917  0.917   0.914  0.914
+        HHO        20.400  19.000    0.916  0.916   0.914  0.914
+        PSO        15.367  16.000    0.917  0.916   0.914  0.914
+        QBHHO-Q4   22.133   9.567    0.917  0.916   0.914  0.914
+        RS            NaN  19.400      NaN  0.917     NaN  0.914
+        SCA        24.767   9.133    0.918  0.915   0.914  0.914
+        WOA        19.500  17.267    0.916  0.915   0.914  0.914
+        bGWO1       9.933  22.733    0.914  0.919   0.914  0.914
+        bGWO2      12.400  11.000    0.918  0.917   0.914  0.914
+unsw    AOA        23.900   9.333    0.483  0.510   0.447  0.447
+        BAOA-S1    16.233  22.767    0.493  0.485   0.447  0.447
+        BAOA-S1LF  16.167  23.800    0.493  0.483   0.447  0.447
+        BHHO-S1     9.333  22.033    0.512  0.490   0.447  0.447
+        BPSO       15.967  16.033    0.506  0.505   0.447  0.447
+        DE         17.267  15.833    0.499  0.507   0.447  0.447
+        GA         15.433  15.267    0.504  0.508   0.447  0.447
+        GWO        23.500  13.200    0.489  0.507   0.447  0.447
+        HHO        20.200  17.800    0.478  0.480   0.447  0.447
+        PSO        17.900  19.667    0.492  0.484   0.447  0.447
+        QBHHO-Q4   25.733   9.000    0.487  0.515   0.447  0.447
+        RS            NaN  20.233      NaN  0.484     NaN  0.447
+        SCA        29.133   8.200    0.482  0.509   0.447  0.447
+        WOA        17.567  17.100    0.481  0.485   0.447  0.447
+        bGWO1      10.667  27.200    0.505  0.477   0.447  0.447
+        bGWO2      19.100  12.533    0.497  0.505   0.447  0.447
+             tag dataset       algo   n  size_gap  p_size  macro_f1_gap  p_macro_f1  fitness_gap  p_fitness
+0   big:flip-std     cic        AOA  30   12.0000  0.0001        0.0116      0.0768       0.0011     1.0000
+1   big:flip-std     cic    BAOA-S1  30   -4.7000  0.0008       -0.0063      1.0000       0.0023     0.0086
+2   big:flip-std     cic  BAOA-S1LF  30   -6.9333  0.0001       -0.0105      0.1311       0.0042     0.0031
+3   big:flip-std     cic    BHHO-S1  30   -7.9000  0.0004       -0.0077      0.8798       0.0018     0.0885
+4   big:flip-std     cic       BPSO  30   -0.2333  1.0000       -0.0010      1.0000       0.0001     1.0000
+5   big:flip-std     cic         DE  30   -0.4000  1.0000        0.0002      1.0000       0.0003     1.0000
+6   big:flip-std     cic         GA  30    0.9667  1.0000        0.0012      1.0000       0.0002     1.0000
+7   big:flip-std     cic        GWO  30    8.0333  0.0001        0.0012      1.0000       0.0018     0.2511
+8   big:flip-std     cic        HHO  30    4.0667  0.1373       -0.0029      1.0000      -0.0000     1.0000
+9   big:flip-std     cic        PSO  30    0.1333  1.0000       -0.0028      1.0000      -0.0008     1.0000
+10  big:flip-std     cic   QBHHO-Q4  30   12.4000  0.0001        0.0096      0.5422      -0.0012     1.0000
+11  big:flip-std     cic        SCA  30   15.8667  0.0001        0.0106      0.0809      -0.0008     1.0000
+12  big:flip-std     cic        WOA  30   -2.1000  1.0000       -0.0014      1.0000      -0.0006     1.0000
+13  big:flip-std     cic      bGWO1  30  -14.1667  0.0001       -0.0082      0.4943      -0.0015     1.0000
+14  big:flip-std     cic      bGWO2  30    3.4000  0.0004        0.0018      1.0000       0.0009     1.0000
+15  big:flip-std     ton        AOA  30    5.0000  0.0001        0.0020      1.0000      -0.0001     1.0000
+16  big:flip-std     ton    BAOA-S1  30   -4.8333  0.0008       -0.0001      1.0000      -0.0006     1.0000
+17  big:flip-std     ton  BAOA-S1LF  30   -6.0667  0.0001       -0.0011      1.0000      -0.0011     0.0334
+18  big:flip-std     ton    BHHO-S1  30   -8.7000  0.0001       -0.0006      1.0000      -0.0014     0.0010
+19  big:flip-std     ton       BPSO  30    0.1000  1.0000        0.0003      1.0000      -0.0002     1.0000
+20  big:flip-std     ton         DE  30    0.2667  1.0000        0.0019      1.0000       0.0005     1.0000
+21  big:flip-std     ton         GA  30    0.4333  1.0000        0.0007      1.0000       0.0005     1.0000
+22  big:flip-std     ton        GWO  30    6.5333  0.0001       -0.0001      1.0000       0.0016     0.0036
+23  big:flip-std     ton        HHO  30    1.4000  1.0000        0.0005      1.0000       0.0001     1.0000
+24  big:flip-std     ton        PSO  30   -0.6333  1.0000        0.0008      1.0000      -0.0008     1.0000
+25  big:flip-std     ton   QBHHO-Q4  30   12.5667  0.0001        0.0018      0.5422       0.0021     0.0073
+26  big:flip-std     ton        SCA  30   15.6333  0.0001        0.0029      1.0000       0.0026     0.0000
+27  big:flip-std     ton        WOA  30    2.2333  1.0000        0.0014      1.0000      -0.0009     1.0000
+28  big:flip-std     ton      bGWO1  30  -12.8000  0.0001       -0.0050      0.0523      -0.0025     0.0016
+29  big:flip-std     ton      bGWO2  30    1.4000  0.0465        0.0014      1.0000       0.0002     1.0000
+30  big:flip-std    unsw        AOA  30   14.5667  0.0001       -0.0276      0.0002       0.0089     0.0003
+31  big:flip-std    unsw    BAOA-S1  30   -6.5333  0.0002        0.0082      1.0000      -0.0033     0.0149
+32  big:flip-std    unsw  BAOA-S1LF  30   -7.6333  0.0001        0.0104      0.0996      -0.0053     0.0000
+33  big:flip-std    unsw    BHHO-S1  30  -12.7000  0.0001        0.0215      0.0003      -0.0082     0.0003
+34  big:flip-std    unsw       BPSO  30   -0.0667  1.0000        0.0005      1.0000      -0.0007     1.0000
+35  big:flip-std    unsw         DE  30    1.4333  0.8034       -0.0074      0.5422       0.0023     1.0000
+36  big:flip-std    unsw         GA  30    0.1667  1.0000       -0.0040      1.0000      -0.0002     1.0000
+37  big:flip-std    unsw        GWO  30   10.3000  0.0001       -0.0180      0.0020       0.0087     0.0000
+38  big:flip-std    unsw        HHO  30    2.4000  1.0000       -0.0027      1.0000       0.0011     1.0000
+39  big:flip-std    unsw        PSO  30   -1.7667  0.8034        0.0080      1.0000      -0.0022     1.0000
+40  big:flip-std    unsw   QBHHO-Q4  30   16.7333  0.0001       -0.0281      0.0000       0.0115     0.0000
+41  big:flip-std    unsw        SCA  30   20.9333  0.0001       -0.0265      0.0000       0.0115     0.0000
+42  big:flip-std    unsw        WOA  30    0.4667  1.0000       -0.0035      1.0000       0.0027     1.0000
+43  big:flip-std    unsw      bGWO1  30  -16.5333  0.0001        0.0275      0.0010      -0.0101     0.0006
+44  big:flip-std    unsw      bGWO2  30    6.5667  0.0002       -0.0080      1.0000       0.0034     0.0643
+0     big:std-RS     cic        AOA  30       NaN     NaN       -0.0053      1.0000      -0.0068     0.0001
+1     big:std-RS     cic    BAOA-S1  30       NaN     NaN        0.0019      1.0000      -0.0010     0.6012
+2     big:std-RS     cic  BAOA-S1LF  30       NaN     NaN        0.0048      0.7491      -0.0021     0.0487
+3     big:std-RS     cic    BHHO-S1  30       NaN     NaN        0.0061      0.1964      -0.0052     0.0000
+4     big:std-RS     cic       BPSO  30       NaN     NaN        0.0084      0.0065      -0.0127     0.0000
+5     big:std-RS     cic         DE  30       NaN     NaN        0.0074      0.0431      -0.0123     0.0000
+6     big:std-RS     cic         GA  30       NaN     NaN        0.0047      0.2191      -0.0132     0.0001
+7     big:std-RS     cic        GWO  30       NaN     NaN        0.0046      1.0000      -0.0099     0.0001
+8     big:std-RS     cic        HHO  30       NaN     NaN        0.0017      1.0000       0.0026     0.1826
+9     big:std-RS     cic        PSO  30       NaN     NaN        0.0028      1.0000      -0.0051     0.0001
+10    big:std-RS     cic   QBHHO-Q4  30       NaN     NaN       -0.0020      1.0000      -0.0048     0.0000
+11    big:std-RS     cic        SCA  30       NaN     NaN       -0.0048      1.0000      -0.0023     0.2639
+12    big:std-RS     cic        WOA  30       NaN     NaN        0.0001      1.0000       0.0001     1.0000
+13    big:std-RS     cic      bGWO1  30       NaN     NaN        0.0070      0.0343      -0.0031     0.0048
+14    big:std-RS     cic      bGWO2  30       NaN     NaN        0.0061      1.0000      -0.0119     0.0000
+15    big:std-RS     ton        AOA  30       NaN     NaN       -0.0022      1.0000      -0.0031     0.0000
+16    big:std-RS     ton    BAOA-S1  30       NaN     NaN       -0.0012      1.0000       0.0004     0.9356
+17    big:std-RS     ton  BAOA-S1LF  30       NaN     NaN        0.0001      1.0000       0.0004     0.6012
+18    big:std-RS     ton    BHHO-S1  30       NaN     NaN       -0.0005      1.0000      -0.0019     0.0002
+19    big:std-RS     ton       BPSO  30       NaN     NaN        0.0004      1.0000      -0.0050     0.0001
+20    big:std-RS     ton         DE  30       NaN     NaN        0.0004      1.0000      -0.0047     0.0001
+21    big:std-RS     ton         GA  30       NaN     NaN        0.0000      1.0000      -0.0054     0.0001
+22    big:std-RS     ton        GWO  30       NaN     NaN       -0.0000      1.0000      -0.0046     0.0001
+23    big:std-RS     ton        HHO  30       NaN     NaN       -0.0017      1.0000       0.0023     0.0181
+24    big:std-RS     ton        PSO  30       NaN     NaN       -0.0009      1.0000      -0.0012     0.1826
+25    big:std-RS     ton   QBHHO-Q4  30       NaN     NaN       -0.0017      1.0000      -0.0035     0.0001
+26    big:std-RS     ton        SCA  30       NaN     NaN       -0.0021      0.8798      -0.0022     0.0006
+27    big:std-RS     ton        WOA  30       NaN     NaN       -0.0026      0.8131       0.0014     0.2479
+28    big:std-RS     ton      bGWO1  30       NaN     NaN        0.0018      1.0000      -0.0001     1.0000
+29    big:std-RS     ton      bGWO2  30       NaN     NaN       -0.0006      1.0000      -0.0048     0.0001
+30    big:std-RS    unsw        AOA  30       NaN     NaN        0.0259      0.0013      -0.0159     0.0000
+31    big:std-RS    unsw    BAOA-S1  30       NaN     NaN        0.0001      1.0000       0.0012     0.3593
+32    big:std-RS    unsw  BAOA-S1LF  30       NaN     NaN       -0.0015      1.0000       0.0027     0.0388
+33    big:std-RS    unsw    BHHO-S1  30       NaN     NaN        0.0057      1.0000      -0.0049     0.0006
+34    big:std-RS    unsw       BPSO  30       NaN     NaN        0.0206      0.0002      -0.0179     0.0001
+35    big:std-RS    unsw         DE  30       NaN     NaN        0.0221      0.0002      -0.0176     0.0000
+36    big:std-RS    unsw         GA  30       NaN     NaN        0.0237      0.0001      -0.0196     0.0000
+37    big:std-RS    unsw        GWO  30       NaN     NaN        0.0227      0.0001      -0.0176     0.0000
+38    big:std-RS    unsw        HHO  30       NaN     NaN       -0.0040      1.0000       0.0034     0.1438
+39    big:std-RS    unsw        PSO  30       NaN     NaN       -0.0008      1.0000      -0.0050     0.0025
+40    big:std-RS    unsw   QBHHO-Q4  30       NaN     NaN        0.0304      0.0000      -0.0154     0.0000
+41    big:std-RS    unsw        SCA  30       NaN     NaN        0.0242      0.0001      -0.0123     0.0000
+42    big:std-RS    unsw        WOA  30       NaN     NaN        0.0001      1.0000      -0.0011     1.0000
+43    big:std-RS    unsw      bGWO1  30       NaN     NaN       -0.0072      0.8986      -0.0009     1.0000
+44    big:std-RS    unsw      bGWO2  30       NaN     NaN        0.0205      0.0095      -0.0186     0.0000
+ids          macro_f1  rf_f1
+dataset                 
+cic         0.560  0.594
+ton         0.885  0.911
+unsw        0.447  0.496
+uci              macro_f1  rf_f1
+dataset                     
+arrhythmia      0.292  0.445
+dermatology     0.920  0.932
+hillvalley      0.514  0.533
+ionosphere      0.833  0.901
+landsat         0.825  0.839
+libras          0.620  0.674
+musk1           0.835  0.847
+semeion         0.830  0.881
+sonar           0.763  0.758
+soybean         0.761  0.868
+splice          0.753  0.915
+wdbc            0.947  0.946
+wpbc            0.567  0.542
+big          macro_f1  rf_f1
+dataset                 
+cic         0.584  0.619
+ton         0.917  0.934
+unsw        0.495  0.536
+              cells  sig
+tag                     
+big:flip-std     45    6
+big:std-RS       45    6
+ids:flip-std     45    9
+ids:std-RS       45    2
+uci:flip-std    195   24
+uci:std-RS      195   16
+              tag      dataset       algo   n  rf_f1_gap  p_rf_f1
+0    ids:flip-std          cic        AOA  30     0.0285   0.0008
+3    ids:flip-std          cic    BHHO-S1  30    -0.0251   0.0216
+7    ids:flip-std          cic        GWO  30     0.0178   0.0152
+11   ids:flip-std          cic        SCA  30     0.0420   0.0000
+13   ids:flip-std          cic      bGWO1  30    -0.0256   0.0011
+15   ids:flip-std          ton        AOA  30     0.0079   0.0095
+17   ids:flip-std          ton  BAOA-S1LF  30    -0.0081   0.0303
+22   ids:flip-std          ton        GWO  30     0.0061   0.0352
+26   ids:flip-std          ton        SCA  30     0.0101   0.0000
+11     ids:std-RS          cic        SCA  30    -0.0259   0.0014
+15     ids:std-RS          ton        AOA  30    -0.0071   0.0019
+25   uci:flip-std  dermatology   QBHHO-Q4  30     0.0329   0.0359
+28   uci:flip-std  dermatology      bGWO1  30    -0.0263   0.0174
+45   uci:flip-std   ionosphere        AOA  30     0.0347   0.0215
+55   uci:flip-std   ionosphere   QBHHO-Q4  30     0.0328   0.0234
+56   uci:flip-std   ionosphere        SCA  30     0.0476   0.0014
+58   uci:flip-std   ionosphere      bGWO1  30    -0.0354   0.0052
+60   uci:flip-std      landsat        AOA  30     0.0103   0.0157
+70   uci:flip-std      landsat   QBHHO-Q4  30     0.0120   0.0003
+71   uci:flip-std      landsat        SCA  30     0.0157   0.0000
+73   uci:flip-std      landsat      bGWO1  30    -0.0126   0.0000
+75   uci:flip-std       libras        AOA  30     0.0339   0.0100
+86   uci:flip-std       libras        SCA  30     0.0496   0.0002
+105  uci:flip-std      semeion        AOA  30     0.0343   0.0000
+107  uci:flip-std      semeion  BAOA-S1LF  30    -0.0154   0.0126
+112  uci:flip-std      semeion        GWO  30     0.0306   0.0000
+113  uci:flip-std      semeion        HHO  30     0.0101   0.0194
+115  uci:flip-std      semeion   QBHHO-Q4  30     0.0266   0.0002
+116  uci:flip-std      semeion        SCA  30     0.0331   0.0000
+118  uci:flip-std      semeion      bGWO1  30    -0.0492   0.0000
+119  uci:flip-std      semeion      bGWO2  30     0.0334   0.0000
+146  uci:flip-std      soybean        SCA  30     0.0909   0.0000
+160  uci:flip-std       splice   QBHHO-Q4  30     0.0352   0.0000
+161  uci:flip-std       splice        SCA  30     0.0397   0.0000
+163  uci:flip-std       splice      bGWO1  30    -0.0181   0.0002
+12     uci:std-RS   arrhythmia        WOA  30    -0.0732   0.0278
+26     uci:std-RS  dermatology        SCA  30    -0.0343   0.0227
+42     uci:std-RS   hillvalley        WOA  30    -0.0298   0.0008
+45     uci:std-RS   ionosphere        AOA  30    -0.0366   0.0176
+52     uci:std-RS   ionosphere        GWO  30    -0.0253   0.0341
+56     uci:std-RS   ionosphere        SCA  30    -0.0414   0.0057
+57     uci:std-RS   ionosphere        WOA  30    -0.0405   0.0341
+60     uci:std-RS      landsat        AOA  30    -0.0080   0.0104
+105    uci:std-RS      semeion        AOA  30    -0.0230   0.0001
+108    uci:std-RS      semeion    BHHO-S1  30     0.0128   0.0251
+112    uci:std-RS      semeion        GWO  30    -0.0209   0.0005
+116    uci:std-RS      semeion        SCA  30    -0.0185   0.0057
+118    uci:std-RS      semeion      bGWO1  30     0.0135   0.0051
+119    uci:std-RS      semeion      bGWO2  30    -0.0232   0.0000
+160    uci:std-RS       splice   QBHHO-Q4  30    -0.0297   0.0005
+161    uci:std-RS       splice        SCA  30    -0.0330   0.0007
+3    big:flip-std          cic    BHHO-S1  30    -0.0149   0.0381
+11   big:flip-std          cic        SCA  30     0.0219   0.0064
+13   big:flip-std          cic      bGWO1  30    -0.0220   0.0012
+26   big:flip-std          ton        SCA  30     0.0049   0.0207
+28   big:flip-std          ton      bGWO1  30    -0.0053   0.0049
+35   big:flip-std         unsw         DE  30    -0.0127   0.0053
+3      big:std-RS          cic    BHHO-S1  30     0.0146   0.0319
+13     big:std-RS          cic      bGWO1  30     0.0147   0.0145
+35     big:std-RS         unsw         DE  30     0.0174   0.0004
+36     big:std-RS         unsw         GA  30     0.0166   0.0110
+40     big:std-RS         unsw   QBHHO-Q4  30     0.0155   0.0049
+44     big:std-RS         unsw      bGWO2  30     0.0143   0.0227

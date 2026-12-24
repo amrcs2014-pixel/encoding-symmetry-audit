@@ -1,0 +1,74 @@
+gmode             flip  rand   std
+dataset algo                      
+False   BHHO-S1   24.1  43.7  46.5
+        HHO       43.6  45.8  35.6
+        QBHHO-Q4  59.0  42.9  18.3
+True    BHHO-S1   33.1  47.0  61.6
+        HHO       54.1  49.8  44.8
+        QBHHO-Q4  65.1  45.5  27.3
+            tag dataset      algo   n  size_gap  p_size  macro_f1_gap  p_macro_f1  fitness_gap  p_fitness
+0  ids:flip-std     cic   BHHO-S1  30   -9.4667  0.0000       -0.0114      0.0770          NaN        NaN
+1  ids:flip-std     cic       HHO  30    4.1667  0.0177        0.0061      0.4965          NaN        NaN
+2  ids:flip-std     cic  QBHHO-Q4  30   13.7000  0.0000        0.0178      0.0002          NaN        NaN
+3  ids:flip-std     ton   BHHO-S1  30  -10.5333  0.0000       -0.0001      1.0000          NaN        NaN
+4  ids:flip-std     ton       HHO  30    2.8667  0.0600        0.0041      0.4965          NaN        NaN
+5  ids:flip-std     ton  QBHHO-Q4  30   14.1667  0.0000        0.0010      1.0000          NaN        NaN
+6  ids:flip-std    unsw   BHHO-S1  30  -14.6000  0.0000        0.0226      0.0002          NaN        NaN
+7  ids:flip-std    unsw       HHO  30    4.2000  0.0501       -0.0147      0.1822          NaN        NaN
+8  ids:flip-std    unsw  QBHHO-Q4  30   18.0000  0.0000       -0.0302      0.0000          NaN        NaN
+0  ids:rand-std     cic   BHHO-S1  30   -6.9333  0.0000       -0.0127      0.0205          NaN        NaN
+1  ids:rand-std     cic       HHO  30    0.1333  0.8911        0.0051      1.0000          NaN        NaN
+2  ids:rand-std     cic  QBHHO-Q4  30    5.6667  0.0001        0.0085      0.0843          NaN        NaN
+3  ids:rand-std     ton   BHHO-S1  30   -4.3000  0.0009        0.0014      1.0000          NaN        NaN
+4  ids:rand-std     ton       HHO  30    1.8667  0.2128        0.0044      0.2836          NaN        NaN
+5  ids:rand-std     ton  QBHHO-Q4  30    7.3000  0.0000        0.0006      1.0000          NaN        NaN
+6  ids:rand-std    unsw   BHHO-S1  30   -6.4000  0.0001        0.0061      1.0000          NaN        NaN
+7  ids:rand-std    unsw       HHO  30    4.1000  0.0146       -0.0024      1.0000          NaN        NaN
+8  ids:rand-std    unsw  QBHHO-Q4  30    9.1667  0.0000       -0.0274      0.0001          NaN        NaN
+0    ids:std-RS     cic   BHHO-S1  30       NaN     NaN        0.0047      0.8681      -0.0049     0.0013
+1    ids:std-RS     cic       HHO  30       NaN     NaN       -0.0066      0.6318       0.0081     0.0004
+2    ids:std-RS     cic  QBHHO-Q4  30       NaN     NaN       -0.0074      0.2363      -0.0089     0.0009
+3    ids:std-RS     ton   BHHO-S1  30       NaN     NaN       -0.0007      0.8681      -0.0027     0.0009
+4    ids:std-RS     ton       HHO  30       NaN     NaN       -0.0051      0.1251       0.0052     0.0009
+5    ids:std-RS     ton  QBHHO-Q4  30       NaN     NaN       -0.0014      0.8681      -0.0039     0.0001
+6    ids:std-RS    unsw   BHHO-S1  30       NaN     NaN       -0.0127      0.0086      -0.0052     0.0009
+7    ids:std-RS    unsw       HHO  30       NaN     NaN       -0.0131      0.1082       0.0037     0.1403
+8    ids:std-RS    unsw  QBHHO-Q4  30       NaN     NaN        0.0151      0.0431      -0.0158     0.0000
+0  ids:cap-full     cic   BHHO-S1  30    0.4333  1.0000        0.0010      1.0000       0.0035     0.0449
+1  ids:cap-full     cic       HHO  30    0.4333  1.0000       -0.0056      0.6290       0.0029     0.8810
+2  ids:cap-full     cic  QBHHO-Q4  30    0.0333  1.0000       -0.0060      1.0000       0.0016     0.8134
+3  ids:cap-full     ton   BHHO-S1  30    1.3667  1.0000       -0.0022      0.6725       0.0009     0.0947
+4  ids:cap-full     ton       HHO  30    0.7333  1.0000       -0.0016      1.0000       0.0004     0.8810
+5  ids:cap-full     ton  QBHHO-Q4  30    0.1000  1.0000       -0.0003      1.0000       0.0016     0.0947
+6  ids:cap-full    unsw   BHHO-S1  30    2.0000  1.0000       -0.0002      1.0000       0.0020     0.4080
+7  ids:cap-full    unsw       HHO  30   -1.9333  1.0000        0.0077      1.0000      -0.0058     0.2024
+8  ids:cap-full    unsw  QBHHO-Q4  30    0.6333  1.0000       -0.0039      1.0000       0.0035     0.0947
+                            size        f1  nsize  nf1
+tag          algo                                     
+uci:cap-full BHHO-S1    1.607692 -0.001322      0    0
+             HHO       -0.720513 -0.001854      0    0
+             QBHHO-Q4  -0.087179  0.000117      0    0
+uci:flip-std BHHO-S1  -25.956410 -0.002240     13    1
+             HHO        8.753846  0.002590      1    0
+             QBHHO-Q4  49.151282 -0.010874     13    4
+uci:rand-std BHHO-S1   -4.153846 -0.001903      6    1
+             HHO       12.241026  0.001990      6    0
+             QBHHO-Q4  30.725641 -0.011650     13    4
+uci:std-RS   BHHO-S1         NaN  0.006540      0    0
+             HHO             NaN -0.003854      0    0
+             QBHHO-Q4        NaN  0.013654      0    4
+             tag     dataset      algo   n  size_gap  p_size  macro_f1_gap  p_macro_f1  fitness_gap  p_fitness
+2   uci:flip-std  arrhythmia  QBHHO-Q4  30  140.3000  0.0001       -0.1070      0.0000          NaN        NaN
+11  uci:flip-std  ionosphere  QBHHO-Q4  30   11.4000  0.0001       -0.0484      0.0048          NaN        NaN
+23  uci:flip-std     semeion  QBHHO-Q4  30  100.9333  0.0001        0.0238      0.0000          NaN        NaN
+30  uci:flip-std      splice   BHHO-S1  30  -79.6667  0.0001        0.0306      0.0016          NaN        NaN
+32  uci:flip-std      splice  QBHHO-Q4  30  138.8333  0.0001       -0.0714      0.0000          NaN        NaN
+2   uci:rand-std  arrhythmia  QBHHO-Q4  30  113.0667  0.0001       -0.0926      0.0000          NaN        NaN
+11  uci:rand-std  ionosphere  QBHHO-Q4  30    7.0667  0.0001       -0.0395      0.0071          NaN        NaN
+21  uci:rand-std     semeion   BHHO-S1  30  -66.7333  0.0001       -0.0111      0.0092          NaN        NaN
+23  uci:rand-std     semeion  QBHHO-Q4  30   28.6667  0.0001        0.0145      0.0396          NaN        NaN
+32  uci:rand-std      splice  QBHHO-Q4  30   95.7333  0.0001       -0.0632      0.0000          NaN        NaN
+2     uci:std-RS  arrhythmia  QBHHO-Q4  30       NaN     NaN        0.1030      0.0000      -0.0833     0.0000
+11    uci:std-RS  ionosphere  QBHHO-Q4  30       NaN     NaN        0.0452      0.0016      -0.0494     0.0001
+23    uci:std-RS     semeion  QBHHO-Q4  30       NaN     NaN       -0.0125      0.0137       0.0036     0.4646
+32    uci:std-RS      splice  QBHHO-Q4  30       NaN     NaN        0.0741      0.0000      -0.0808     0.0000

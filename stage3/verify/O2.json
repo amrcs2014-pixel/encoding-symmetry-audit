@@ -1,0 +1,35 @@
+{
+  "key": "O2",
+  "text_read_url": "https://www.mdpi.com/2079-9292/8/10/1130/htm",
+  "readable": true,
+  "quotes": {
+    "representation_quote": "found (Section 3.2, exact wording; quadratic Q1-Q4 are in Section 4, Table 2 as stated)",
+    "bounds_quote": "found (both fragments: 'ub and lb are the upper and lower boundaries of search space' after Eq. 3; Figure 3 caption reads 'Sample quadratic transfer functions with x max = 6')",
+    "decode_rule_quote": "found (Eq. 19; Eq. 18 has the same form; Eq. 17 is '1 if rand(0,1) < T(dX), 0 otherwise')",
+    "fitness_quote": "found (Section 5, Eq. 20)",
+    "size_claim_quote": "found, wording exact, but the location is Section 6.4 (Comparison with Other Metaheuristic Algorithms, on Table 14), not Section 6.3",
+    "size_attribution_quote": "found, wording exact, but the location is Section 6.4, not Section 6.3"
+  },
+  "fields": {
+    "family": {"verdict": "agree", "my_value": "HHO", "evidence": "\"This paper proposes the binary version of HHO (BHHO)\" (Abstract)"},
+    "representation": {"verdict": "agree", "my_value": "several_transfer", "evidence": "\"The twelve proposed approaches, BHHO (S1-S4 and V1-V4) and QBHHO (Q1-Q4) are compared\" (Section 6.3)"},
+    "bounds": {"verdict": "agree", "my_value": "not stated", "evidence": "ub and lb in Eq. 3 have no values; x max appears in Table 2 formulas and its value 6 only in the Figure 3 caption ('Sample ... with x max = 6'), not as the run setting."},
+    "decode_rule": {"verdict": "agree", "my_value": "S: bit=1 if rand(0,1) < T(dX) else 0; V and Q: complement if rand(0,1) < T(dX) else keep; all strict <", "evidence": "Eqs. 17, 18, 19 (Sections 3.2 and 4)"},
+    "polarity": {"verdict": "agree", "my_value": "1_selected", "evidence": "\"Bit '1' indicates that the feature is selected, whereas bit '0' represents the unselected feature\" (Section 5)"},
+    "initialisation": {"verdict": "agree", "my_value": "not stated", "evidence": "\"Initialize the X i for N hawks\" (Algorithms 1 and 2, line 1) - no distribution given"},
+    "fitness_form": {"verdict": "agree", "my_value": "weighted_error_size", "evidence": "\"Fitness Function = alpha Error + (1 - alpha) |S|/|F|\" (Eq. 20)"},
+    "alpha_beta": {"verdict": "agree", "my_value": "0.99, 0.01", "evidence": "\"we choose the alpha = 0.99 since the classification performance is the most important\" (Section 6.2); beta = 1 - alpha by Eq. 20"},
+    "baseline_random_search": {"verdict": "agree", "my_value": "no", "evidence": "Compared methods are BDE, BFPA, BMVO, BSSA, GA (Section 6.4)."},
+    "baseline_symmetric": {"verdict": "agree", "my_value": "yes", "evidence": "\"We utilize a simple GA with roulette wheel selection and single crossover for comparison\" (Section 6.4)"},
+    "baseline_all_features": {"verdict": "agree", "my_value": "no", "evidence": "Tables 4-14 report only the BHHO/QBHHO variants and the five metaheuristics; no full-feature-set result."},
+    "baseline_filter": {"verdict": "agree", "my_value": "no", "evidence": "No filter method among the compared methods (Section 6.4)."},
+    "encoding_control": {"verdict": "agree", "my_value": "no", "evidence": "Twelve transfer functions are compared, but no flipped/permuted/randomised encoding and no fitness-free test."},
+    "size_reported": {"verdict": "agree", "my_value": "yes", "evidence": "\"Table 14 outlines the experimental results of the average feature size of six different algorithms\" (Section 6.4); Table 8 for the twelve variants"},
+    "size_claim": {"verdict": "agree", "my_value": "explicit_fewer", "evidence": "\"QBHHO can often choose fewer features in most cases (15 datasets)\" (Section 6.4)"},
+    "size_attribution": {"verdict": "agree", "my_value": "algorithm", "evidence": "\"QBHHO was good at finding a smaller subset of relevant features\" (Section 6.4). Weak: no mechanism is named; Section 6.3 says the \"V-shaped transfer function can significantly reduce the number of features\" (an encoding statement about the paper's own variants)."},
+    "test_on_size": {"verdict": "agree", "my_value": "no", "evidence": "The only test is the Wilcoxon signed-rank test of Table 15; nothing says it was applied to feature size."},
+    "test_on_accuracy": {"verdict": "cannot tell", "my_value": "not stated which measure was tested", "evidence": "\"we apply the Wilcoxon signed-rank test to examine whether the performance of the proposed QBHHO is significantly better\" (Section 6.4); Table 15 caption is only \"P-values of Wilcoxon signed-rank test\"."},
+    "code_available": {"verdict": "agree", "my_value": "no", "evidence": "No code link; only the UCI repository URL in the references."}
+  },
+  "comments": "Read the MDPI open-access HTML in full (Sections 1-7, Tables 1-15 captions and Table 2, 3, 9, 15 contents). All six quotes are in the paper with exact wording; the two size quotes are in Section 6.4, not 6.3 as recorded. test_on_accuracy = yes is an inference: the paper tests an unnamed 'performance' measure (the coder's notes acknowledge this). size_attribution = algorithm rests on a sentence that names no mechanism; 'none' would also be defensible, and the proposed method's only difference from BHHO is its transfer function."
+}

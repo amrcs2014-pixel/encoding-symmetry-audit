@@ -1,0 +1,15 @@
+item,count,of,share
+bounds not stated,11,18,0.61
+decode_rule not stated,4,18,0.22
+polarity not stated,6,18,0.33
+initialisation not stated,10,18,0.56
+baseline_random_search = yes,1,18,0.06
+baseline_symmetric = yes,14,18,0.78
+baseline_all_features = yes,6,18,0.33
+baseline_filter = yes,0,18,0.0
+encoding_control = yes,0,18,0.0
+size_reported = yes,16,18,0.89
+test_on_size = yes,1,18,0.06
+test_on_accuracy = yes,12,18,0.67
+code_available = yes,1,18,0.06
+size_claim = explicit_fewer,14,18,0.78

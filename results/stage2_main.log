@@ -1,0 +1,91 @@
+[Parallel(n_jobs=-2)]: Using backend LokyBackend with 11 concurrent workers.
+[Parallel(n_jobs=-2)]: Done  28 tasks      | elapsed:  1.3min
+[Parallel(n_jobs=-2)]: Done 178 tasks      | elapsed:  5.1min
+[Parallel(n_jobs=-2)]: Done 428 tasks      | elapsed: 10.6min
+[Parallel(n_jobs=-2)]: Done 778 tasks      | elapsed: 19.7min
+[Parallel(n_jobs=-2)]: Done 1228 tasks      | elapsed: 37.8min
+[Parallel(n_jobs=-2)]: Done 1778 tasks      | elapsed: 51.9min
+[Parallel(n_jobs=-2)]: Done 2428 tasks      | elapsed: 71.3min
+[Parallel(n_jobs=-2)]: Done 3178 tasks      | elapsed: 91.5min
+[Parallel(n_jobs=-2)]: Done 3510 out of 3510 | elapsed: 106.8min finished
+3510 runs, 6406 s -> results/stage2_runs.csv
+w               0.01                  
+T                100                  
+gmode           flip  rand  shuf   std
+dataset algo                          
+cic     AOA     23.3  17.4  11.1  11.6
+        BPSO    17.0  16.8  16.5  17.3
+        DE      17.4  17.9  17.5  17.3
+        GA      17.0  16.8  17.2  17.7
+        GWO     22.2  18.5  14.1  13.6
+        HHO     23.0  19.9  19.9  19.8
+        PSO     17.7  17.9  18.1  18.2
+        RS       NaN   NaN   NaN  20.8
+        RS-p12   NaN   NaN   NaN   8.1
+        RS-p25   NaN   NaN   NaN  12.6
+        SCA     26.8  20.3  11.5  10.8
+        WOA     22.0  20.0  21.7  21.4
+ton     AOA     13.7  10.8   7.8   7.7
+        BPSO     9.6   9.5   9.6  10.2
+        DE      11.1  10.4  10.5  10.9
+        GA      10.2   9.8   9.7  10.0
+        GWO     17.0  12.9   8.7   8.6
+        HHO     20.3  18.0  15.8  16.0
+        PSO     14.0  13.9  13.5  13.8
+        RS       NaN   NaN   NaN  19.9
+        RS-p12   NaN   NaN   NaN   7.5
+        RS-p25   NaN   NaN   NaN  13.3
+        SCA     24.4  16.3   8.3   8.1
+        WOA     18.6  18.2  17.7  17.9
+unsw    AOA     25.4  18.1   8.6   8.7
+        BPSO    16.8  16.7  17.3  16.6
+        DE      17.5  17.9  17.4  19.1
+        GA      16.8  16.6  17.3  17.0
+        GWO     22.6  17.7  12.4  12.6
+        HHO     22.8  20.3  18.4  19.0
+        PSO     20.3  18.5  19.0  19.1
+        RS       NaN   NaN   NaN  20.3
+        RS-p12   NaN   NaN   NaN   6.4
+        RS-p25   NaN   NaN   NaN  10.5
+        SCA     29.8  19.9   7.7   8.1
+        WOA     20.9  20.6  20.0  19.0
+w                0.01                     
+T                 100                     
+gmode            flip   rand   shuf    std
+dataset algo                              
+cic     AOA     0.568  0.558  0.548  0.554
+        BPSO    0.562  0.567  0.565  0.563
+        DE      0.564  0.562  0.564  0.564
+        GA      0.564  0.564  0.563  0.564
+        GWO     0.568  0.566  0.557  0.561
+        HHO     0.556  0.556  0.556  0.559
+        PSO     0.557  0.559  0.558  0.562
+        RS        NaN    NaN    NaN  0.560
+        RS-p12    NaN    NaN    NaN  0.532
+        RS-p25    NaN    NaN    NaN  0.544
+        SCA     0.566  0.558  0.547  0.546
+        WOA     0.560  0.554  0.557  0.563
+ton     AOA     0.884  0.882  0.883  0.882
+        BPSO    0.889  0.886  0.883  0.884
+        DE      0.885  0.885  0.884  0.884
+        GA      0.888  0.889  0.885  0.886
+        GWO     0.887  0.885  0.885  0.885
+        HHO     0.884  0.880  0.879  0.883
+        PSO     0.887  0.883  0.883  0.885
+        RS        NaN    NaN    NaN  0.886
+        RS-p12    NaN    NaN    NaN  0.875
+        RS-p25    NaN    NaN    NaN  0.882
+        SCA     0.887  0.886  0.885  0.883
+        WOA     0.881  0.883  0.884  0.884
+unsw    AOA     0.436  0.443  0.469  0.468
+        BPSO    0.455  0.455  0.452  0.453
+        DE      0.449  0.448  0.453  0.448
+        GA      0.449  0.455  0.456  0.449
+        GWO     0.450  0.450  0.458  0.461
+        HHO     0.435  0.435  0.430  0.434
+        PSO     0.429  0.443  0.441  0.436
+        RS        NaN    NaN    NaN  0.455
+        RS-p12    NaN    NaN    NaN  0.462
+        RS-p25    NaN    NaN    NaN  0.458
+        SCA     0.436  0.446  0.468  0.464
+        WOA     0.442  0.434  0.439  0.441

@@ -1,0 +1,31 @@
+rank|openalex_id|doi|year|cites|venue|title
+1|W2924610876|10.1109/access.2019.2906757|2019|526|IEEE Access|Binary Optimization Using Hybrid Grey Wolf Optimization for Feature Selection
+2|W2977905330|10.3390/electronics8101130|2019|207|Electronics|A New Quadratic Binary Harris Hawk Optimization for Feature Selection
+3|W2915745584|10.3390/computation7010012|2019|195|Computation|EMG Feature Selection and Classification Using a Pbest-Guide Binary Particle Swarm Optimization
+4|W3115324092|10.1109/access.2020.3047942|2020|185|IEEE Access|A Novel Wrapper-Based Feature Selection for Early Diabetes Prediction Enhanced With a Metaheuristic
+5|W4386432304|10.1109/access.2023.3312022|2023|169|IEEE Access|A Binary Waterwheel Plant Optimization Algorithm for Feature Selection
+6|W3035533770|10.1109/access.2020.3001151|2020|161|IEEE Access|MbGWO-SFS: Modified Binary Grey Wolf Optimizer Based on Stochastic Fractal Search for Feature Selection
+7|W3033046285|10.1109/access.2020.3000040|2020|157|IEEE Access|Binary Multi-Objective Grey Wolf Optimizer for Feature Selection in Classification
+8|W2964358470|10.1007/s12559-019-09668-6|2019|139|Cognitive Computation|Efficient Hybrid Nature-Inspired Binary Optimizers for Feature Selection
+9|W2990388469|10.1016/j.jksuci.2019.11.007|2019|137|J King Saud Univ CIS|A new binary grasshopper optimization algorithm for feature selection problem
+10|W3209790225|10.3390/computers10110136|2021|135|Computers|B-MFO: A Binary Moth-Flame Optimization for Feature Selection from Medical Datasets
+11|W2999529087|10.1109/access.2020.2964321|2020|133|IEEE Access|Enhanced Binary Moth Flame Optimization as a Feature Selection Algorithm to Predict Software Fault Prediction
+12|W3047346450|10.1109/access.2020.3013617|2020|127|IEEE Access|An Efficient Binary Equilibrium Optimizer Algorithm for Feature Selection
+13|W4234632613|10.1007/s00521-020-05560-9|2021|121|Neural Computing and Applications|S-shaped versus V-shaped transfer functions for binary Manta ray foraging optimization in feature selection problem
+14|W3131836387|10.1109/access.2021.3060096|2021|121|IEEE Access|Hybrid Binary Grey Wolf With Harris Hawks Optimizer for Feature Selection
+15|W3023149700|10.1109/access.2020.2992752|2020|113|IEEE Access|Bio-Inspired Feature Selection: An Improved Binary Particle Swarm Optimization Approach
+16|W3023596779|10.1109/access.2020.2991543|2020|111|IEEE Access|Improved Binary Sailfish Optimizer Based on Adaptive beta-Hill Climbing for Feature Selection
+17|W2944479754|10.3390/informatics6020021|2019|107|Informatics|A New Co-Evolution Binary Particle Swarm Optimization with Multiple Inertia Weight Strategy for Feature Selection
+18|W4292411716|10.1016/j.iswa.2022.200114|2022|102|Intelligent Systems with Applications|An improved binary manta ray foraging optimization algorithm based feature selection and random forest classifier for network intrusion detection
+19|W4285818296|10.1109/access.2022.3192472|2022|101|IEEE Access|Cyber Intrusion Detection System Based on a Multiobjective Binary Bat Algorithm for Feature Selection
+20|W4226271076|10.1016/j.knosys.2022.108701|2022|99|Knowledge-Based Systems|Binary Grey Wolf Optimizer with Mutation and Adaptive K-nearest Neighbour for Feature Selection in Parkinson's Disease Diagnosis
+21|W4386275771|10.1109/access.2023.3310429|2023|98|IEEE Access|BAOA: Binary Arithmetic Optimization Algorithm With K-Nearest Neighbor Classifier for Feature Selection
+22|W3121034555|10.1109/access.2021.3049547|2021|91|IEEE Access|bSSA: Binary Salp Swarm Algorithm With Hybrid Data Transformation for Feature Selection
+23|W3026649003|10.1109/access.2020.2996611|2020|82|IEEE Access|Binary Social Mimic Optimization Algorithm With X-Shaped Transfer Function for Feature Selection
+24|W4410428252|10.1109/access.2025.3570901|2025|74|IEEE Access|A New Hybrid PSO-HHO Wrapper Based Optimization for Feature Selection
+25|W4294243546|10.1038/s41598-022-18993-0|2022|73|Scientific Reports|A hybrid binary dwarf mongoose optimization algorithm with simulated annealing for feature selection
+26|W2979687653|10.5121/acij.2019.10501|2019|73|Advanced Computing Int J|Binary Sine Cosine Algorithms for Feature Selection from Medical Data
+27|W2974173314|10.1515/jisys-2019-0062|2019|71|J Intelligent Systems|Binary Genetic Swarm Optimization: A Combination of GA and PSO for Feature Selection
+28|W2947441756|10.1109/access.2019.2919956|2019|66|IEEE Access|A Feature Selection Method Based on Hybrid Improved Binary Quantum Particle Swarm Optimization
+29|W4226239497|10.1007/s11042-022-11949-6|2022|65|Multimedia Tools and Applications|Automatic detection of osteosarcoma with feature selection using binary arithmetic optimization algorithm
+30|W4387450808|10.59277/romjist.2023.3-4.08|2023|63|Romanian J Inf Sci Tech|Binary Anarchic Society Optimization for Feature Selection

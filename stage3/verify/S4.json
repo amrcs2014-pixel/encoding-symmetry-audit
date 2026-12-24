@@ -1,0 +1,111 @@
+{
+  "key": "S4",
+  "text_read_url": "https://www.researchsquare.com/article/rs-613900/latest.pdf (Research Square preprint v1, posted 18 June 2021; full text read)",
+  "readable": true,
+  "quotes": {
+    "representation_quote": "found (Sect. 2.2; wording 'At each iteration, all IWDs achieve their solutions by traversing the nodes of the graph to get a complete solution (i.e., path)'; a near-identical sentence without the comma is also in Sect. 1)",
+    "bounds_quote": "no quote recorded (nothing to check)",
+    "decode_rule_quote": "no quote recorded (nothing to check)",
+    "fitness_quote": "found (Sect. 2.2.1 Heuristic, after the quality-function definition)",
+    "size_claim_quote": "found (Sect. 3, sentence before Table 6; typo 'wit' is in the paper)",
+    "size_attribution_quote": "no quote recorded (nothing to check)"
+  },
+  "fields": {
+    "family": {
+      "verdict": "agree",
+      "my_value": "other",
+      "evidence": "IWD: 'IWD is an efficient population-based nature-inspired meta-heuristic optimization algorithm' (Sect. 2.2)"
+    },
+    "representation": {
+      "verdict": "agree",
+      "my_value": "not stated",
+      "evidence": "Paper does state a representation, a visited feature list built on a complete graph ('Feature list visited by each water drop', Sect. 2.2 Phase 1), but no codebook value fits it; no position vector, transfer function or bit operators"
+    },
+    "bounds": {
+      "verdict": "agree",
+      "my_value": "not applicable",
+      "evidence": "No continuous position exists in the constructive graph search. Strictly the codebook reserves 'not applicable' for native_binary, so this is inconsistent with representation = not stated; 'not stated' would be the other defensible code"
+    },
+    "decode_rule": {
+      "verdict": "agree",
+      "my_value": "not stated",
+      "evidence": "No position-to-bit rule anywhere; subset = list of visited feature nodes"
+    },
+    "polarity": {
+      "verdict": "agree",
+      "my_value": "not stated",
+      "evidence": "No bit vector is defined"
+    },
+    "initialisation": {
+      "verdict": "agree",
+      "my_value": "other (water drops placed randomly on feature nodes)",
+      "evidence": "'The algorithm distributes all the water drops randomly on the nodes of the graph.' (Sect. 2.2, Phase 1)"
+    },
+    "fitness_form": {
+      "verdict": "agree",
+      "my_value": "other",
+      "evidence": "Quality function = number of features in subset / SVM detection rate, minimised (Sect. 2.2.1); a ratio, not a weighted sum. Note Sect. 2.2.1 also says 'we have chosen cross validation error rate as the function' for the heuristic"
+    },
+    "alpha_beta": {
+      "verdict": "agree",
+      "my_value": "not applicable",
+      "evidence": "No weights in the quality function"
+    },
+    "baseline_random_search": {
+      "verdict": "agree",
+      "my_value": "yes (borderline)",
+      "evidence": "'we followed complete randomization without using IWD' (Sect. 2.3); Table 4 'Global Accuracy Rate without using IWD'; text then says applying IWD increases accuracy. But the random subsets are a step of the proposed method (finding LB/UB), one subset per size, not equal budget, and absent from Table 6/8 comparisons; 'no' is also defensible"
+    },
+    "baseline_symmetric": {
+      "verdict": "agree",
+      "my_value": "yes",
+      "evidence": "GA and PSO in Table 6 and Tables 8(a)-(e) (Sect. 3); their encoding is not described"
+    },
+    "baseline_all_features": {
+      "verdict": "agree",
+      "my_value": "no",
+      "evidence": "Sect. 2 says SVM was first trained on the full feature set, but no all-features result is reported in any table"
+    },
+    "baseline_filter": {
+      "verdict": "agree",
+      "my_value": "no",
+      "evidence": "Compared FS methods are ACO, PSO, SA, GA, GSA, IPO, GWO only; Table 9 lists literature CAD systems, none a filter baseline run by the authors"
+    },
+    "encoding_control": {
+      "verdict": "agree",
+      "my_value": "no",
+      "evidence": "No such test"
+    },
+    "size_reported": {
+      "verdict": "agree",
+      "my_value": "yes",
+      "evidence": "Table 6 column 'Number of features selected' per algorithm (Sect. 3)"
+    },
+    "size_claim": {
+      "verdict": "agree",
+      "my_value": "explicit_fewer",
+      "evidence": "'with respect to the number of features in the final subset selected ... IWD wit 2-way thresholding out performs all the other algorithms' (Sect. 3, before Table 6)"
+    },
+    "size_attribution": {
+      "verdict": "agree",
+      "my_value": "none",
+      "evidence": "No explicit credit for the smaller subset. Note the size (70) lies in the preset range LB=60..UB=100, so it is fixed by the thresholding parameter; the text does not say so as an explanation"
+    },
+    "test_on_size": {
+      "verdict": "agree",
+      "my_value": "no",
+      "evidence": "None"
+    },
+    "test_on_accuracy": {
+      "verdict": "agree",
+      "my_value": "no",
+      "evidence": "'Statistical Analysis' of Fig. 8/9 is mean, standard deviation, best and worst over 1000 runs; no hypothesis test"
+    },
+    "code_available": {
+      "verdict": "agree",
+      "my_value": "no",
+      "evidence": "No code link; only Python package list (Table 3)"
+    }
+  },
+  "comments": "Preprint, not the published version. Equation symbols are lost in the PDF text layer, so equations could be checked only through the surrounding prose. All three recorded quotes are present. No field disagreement; two borderline points: baseline_random_search (random subsets are part of the proposed pipeline, unequal budget) and bounds ('not applicable' used although representation is coded 'not stated')."
+}

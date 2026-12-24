@@ -1,0 +1,111 @@
+{
+  "key": "O14",
+  "text_read_url": "https://scispace.com/pdf/hybrid-binary-grey-wolf-with-harris-hawks-optimizer-for-ikc0gftx4l.pdf (opened in browser pane; text layer read, Tables 2, 4, 8 viewed as page images)",
+  "readable": true,
+  "quotes": {
+    "representation_quote": "found (Abstract). Full sentence continues '...into a binary one to meet the feature selection nature requirement.'",
+    "bounds_quote": "found (Table 2 rows: 'Upper search bound (UB) 1', 'Lower search bound (LB) 0'; table is an image)",
+    "decode_rule_quote": "found (Eq. 21 with >= r; Eq. 22 S(x) = 1/(1+e^(-10*(x-0.5))))",
+    "fitness_quote": "found (Eq. 26)",
+    "size_claim_quote": "found (Sec. VI.B)",
+    "size_attribution_quote": "found (Sec. VI.B)"
+  },
+  "fields": {
+    "family": {
+      "verdict": "agree",
+      "my_value": "hybrid",
+      "evidence": "'hybridization between BGWO and HHO algorithms' (Sec. IV)"
+    },
+    "representation": {
+      "verdict": "agree",
+      "my_value": "S_transfer",
+      "evidence": "'sigmoid function was included to update locations of search agents' (Sec. IV, Eq. 21-22)"
+    },
+    "bounds": {
+      "verdict": "agree",
+      "my_value": "[0,1]",
+      "evidence": "Table 2: UB = 1, LB = 0; also 'boundaries of feature selection search space are zero, and one' (Sec. IV)"
+    },
+    "decode_rule": {
+      "verdict": "agree",
+      "my_value": "1 if sigmoid((X1+X2+X3)/3) >= r else 0 (non-strict); S(x)=1/(1+e^(-10(x-0.5))); r uniform in [0,1]",
+      "evidence": "Eq. 21-22, Sec. IV"
+    },
+    "polarity": {
+      "verdict": "agree",
+      "my_value": "not stated",
+      "evidence": "No sentence says what bit 1 means; only 'Sf is the number of selected feature' (Eq. 26)"
+    },
+    "initialisation": {
+      "verdict": "agree",
+      "my_value": "not stated",
+      "evidence": "Algorithm 1: 'Initialize search agents population' with no distribution"
+    },
+    "fitness_form": {
+      "verdict": "agree",
+      "my_value": "weighted_error_size",
+      "evidence": "Eq. 26: fitness = alpha(ER) + (1-alpha)|Sf|/|Tf|"
+    },
+    "alpha_beta": {
+      "verdict": "agree",
+      "my_value": "0.99, 0.01",
+      "evidence": "Table 2: 'Fitness function constant (alpha) 0.99'; 0.01 follows from (1-alpha) in Eq. 26, not printed"
+    },
+    "baseline_random_search": {
+      "verdict": "agree",
+      "my_value": "no",
+      "evidence": "Compared: BGWO, BHHO, BPSO, BGA, BGWOPSO (Sec. V.B)"
+    },
+    "baseline_symmetric": {
+      "verdict": "agree",
+      "my_value": "yes",
+      "evidence": "'comparisons were made between the HBGWOHHO algorithm and BHHO, BPSO, BGA' (Sec. V.B)"
+    },
+    "baseline_all_features": {
+      "verdict": "agree",
+      "my_value": "no",
+      "evidence": "Tables 4 and 8 have columns only for the six algorithms"
+    },
+    "baseline_filter": {
+      "verdict": "agree",
+      "my_value": "no",
+      "evidence": "No filter method in Tables 4-9"
+    },
+    "encoding_control": {
+      "verdict": "agree",
+      "my_value": "no",
+      "evidence": "No such test in Sec. VI"
+    },
+    "size_reported": {
+      "verdict": "agree",
+      "my_value": "yes",
+      "evidence": "Table 8: 'average selected feature size of proposed HBGWOHHO and related work methods'"
+    },
+    "size_claim": {
+      "verdict": "agree",
+      "my_value": "explicit_fewer",
+      "evidence": "'In 13 datasets, HBGWOHHO provided a smaller number of selected features than BGWO, BPSO, and BGA' (Sec. VI.B)"
+    },
+    "size_attribution": {
+      "verdict": "agree",
+      "my_value": "algorithm",
+      "evidence": "'showed an outstanding ability to select a smaller number of features while maintaining high accuracy' (Sec. VI.B)"
+    },
+    "test_on_size": {
+      "verdict": "agree",
+      "my_value": "no",
+      "evidence": "Wilcoxon only on 'the resulting mean fitness' (Sec. VI.D)"
+    },
+    "test_on_accuracy": {
+      "verdict": "agree",
+      "my_value": "yes",
+      "evidence": "'Wilcoxon test was used to assess ... the resulting mean fitness' (Sec. VI.D, Table 10)"
+    },
+    "code_available": {
+      "verdict": "agree",
+      "my_value": "no",
+      "evidence": "No code link; only third-party BGWO/BHHO code 'obtained from [70]' and '[49]'"
+    }
+  },
+  "comments": "Published IEEE Access PDF read via the SciSpace copy in the browser pane (direct non-browser fetch returned 403; not pursued). Table 10 not viewed as image. size_attribution 'algorithm' rests on a weak sentence (states an ability, gives no mechanism); 'none' would be the stricter alternative. Eq. 21 binarises only the GWO exploitation update; how the HHO exploration update (Eq. 23) is binarised is not written. Paper concedes BHHO and BGWOPSO were 'slightly better' on feature size (Sec. VI.C)."
+}

@@ -1,0 +1,110 @@
+{
+  "key": "O7",
+  "text_read_url": "https://scispace.com/pdf/binary-multi-objective-grey-wolf-optimizer-for-feature-3fj6wmr2nu.pdf",
+  "readable": true,
+  "quotes": {
+    "representation_quote": "found (Sec. III-B; actual: 'and thus a binary version is developed based on sigmoid activation function')",
+    "decode_rule_quote": "found (Eq. 18)",
+    "fitness_quote": "found (text under Eq. 25; sentence ends '... error rate as the second objective')",
+    "size_claim_quote": "found (Sec. V-B, last sentence; actual begins 'the proposed BMOGWO-S has a powerful ability ...')",
+    "size_attribution_quote": "found (Sec. V-D)"
+  },
+  "fields": {
+    "family": {
+      "verdict": "agree",
+      "my_value": "GWO",
+      "evidence": "Title/abstract: binary version of MOGWO"
+    },
+    "representation": {
+      "verdict": "agree",
+      "my_value": "S_transfer",
+      "evidence": "Eq. 18: '1 if sigmoid((x1+x2+x3)/3) >= rand'; rand uniform in [0,1]"
+    },
+    "bounds": {
+      "verdict": "agree",
+      "my_value": "not stated",
+      "evidence": "No search range given in Sec. III or Table 2 (Table 2 lists iterations, population, archive size, alpha, nGrid, beta, gamma, etc.)"
+    },
+    "decode_rule": {
+      "verdict": "agree",
+      "my_value": "1 if sigmoid((x1+x2+x3)/3) >= rand else 0; sigmoid(a)=1/(1+e^(-10(x-0.5))); non-strict",
+      "evidence": "Eq. 18-19; x1..x3 from Eq. 20-24"
+    },
+    "polarity": {
+      "verdict": "agree",
+      "my_value": "not stated",
+      "evidence": "No sentence stating that 1 means selected"
+    },
+    "initialisation": {
+      "verdict": "agree",
+      "my_value": "not stated",
+      "evidence": "Algorithm 1: 'Initialization of parameters'; Fig. 4: 'Initialize population of GW' - no distribution"
+    },
+    "fitness_form": {
+      "verdict": "agree",
+      "my_value": "multi_objective",
+      "evidence": "Eq. 25: minimise f1 = M/N and f2 = error rate; Pareto archive"
+    },
+    "alpha_beta": {
+      "verdict": "agree",
+      "my_value": "not applicable",
+      "evidence": ""
+    },
+    "baseline_random_search": {
+      "verdict": "agree",
+      "my_value": "no",
+      "evidence": "Sec. IV-A: three benchmarking methods: BMOGWO-V, NSGA-II, MOPSO"
+    },
+    "baseline_symmetric": {
+      "verdict": "agree",
+      "my_value": "yes",
+      "evidence": "Sec. IV-A: NSGA-II (a GA) and MOPSO made binary 'using the sigmoid transfer function'; both are multi-objective variants"
+    },
+    "baseline_all_features": {
+      "verdict": "agree",
+      "my_value": "yes",
+      "evidence": "Sec. V-B: 'the ANN classification error rate using all features are specified on the top of each graph'"
+    },
+    "baseline_filter": {
+      "verdict": "agree",
+      "my_value": "no",
+      "evidence": ""
+    },
+    "encoding_control": {
+      "verdict": "agree",
+      "my_value": "no",
+      "evidence": "Only an S (sigmoid) versus tanh transfer comparison; no flip/permutation/fitness-free test"
+    },
+    "size_reported": {
+      "verdict": "agree",
+      "my_value": "yes",
+      "evidence": "Table 3: min, max, range, STD, average number of selected features for BMOGWO-S, BMOPSO, NSGA-II (not for BMOGWO-V)"
+    },
+    "size_claim": {
+      "verdict": "agree",
+      "my_value": "explicit_fewer",
+      "evidence": "Sec. V-B: 'BMOGWO-S has a powerful ability in eliminating redundant features compared with BMOPSO and NSGA-II'"
+    },
+    "size_attribution": {
+      "verdict": "agree",
+      "my_value": "algorithm",
+      "evidence": "Sec. V-D: superiority in 'the reduction of features and error rate' is 'due to the special characteristics of the algorithm ... exploration and exploitation'"
+    },
+    "test_on_size": {
+      "verdict": "agree",
+      "my_value": "no",
+      "evidence": "Table 3 'Statistic results' are descriptive only (Min, Max, Range, STD, Average)"
+    },
+    "test_on_accuracy": {
+      "verdict": "agree",
+      "my_value": "no",
+      "evidence": "No hypothesis test anywhere in the text"
+    },
+    "code_available": {
+      "verdict": "agree",
+      "my_value": "no",
+      "evidence": "No code link; only 'coded and implemented using MATLAB R2017a'"
+    }
+  },
+  "comments": "Full published PDF read (IEEE Access 8:106247-106263) via the SciSpace copy; text extracted from the PDF, Table 2, Table 3 and Fig. 4 read from rendered page images. Five of five quotes found; all coded fields agree. Typo in the paper: Eq. 19 writes sigmoid(a) with x in the exponent, and 'uniform in [1,0]'."
+}

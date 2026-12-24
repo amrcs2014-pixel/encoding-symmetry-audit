@@ -1,0 +1,35 @@
+{
+  "key": "S8",
+  "text_read_url": "https://arxiv.org/pdf/2005.04593",
+  "readable": true,
+  "quotes": {
+    "representation_quote": "found (Section 3.1: 'The whales are represented as binary strings ... where `1' implies that the feature is selected in the subset and `0' otherwise')",
+    "bounds_quote": "no quote to check (coded 'not applicable')",
+    "decode_rule_quote": "no quote to check (coded 'not stated'); confirmed that the paper gives no rule converting the real-valued results of Eqs. 2, 3, 8 into bits",
+    "fitness_quote": "found (Section 3.1.2, Eq. 12; checked on the rendered PDF page: fitness_i = alpha * acc_i + beta * (totFeat - |whale_i|)/totFeat)",
+    "size_claim_quote": "found (Section 4.3, on Table 7)",
+    "size_attribution_quote": "found (Section 4.3; sentence begins 'The fact that this accuracy is achieved using a lower number of average features (for 13 datasets out of 18) shows that the search space is better explored')"
+  },
+  "fields": {
+    "family": {"verdict": "agree", "my_value": "WOA", "evidence": "\"an embedded version of WOA called Embedded Chaotic Whale Survival Algorithm (ECWSA)\" (Abstract)"},
+    "representation": {"verdict": "disagree", "my_value": "not stated", "evidence": "Binary strings are stated, but the move operators are real-valued: \"X(t+1) = |X*(t) - X(t)|.e^{bl}.cos(2*pi*l) + X*(t)\" (Eq. 2); no binarisation step is given. Codebook defines native_binary as 'operators act on bits'; only the mRMR local search (set union/difference, Eqs. 13-14) does. Borderline: depends on whether the stated string type or the stated operators decide the code."},
+    "bounds": {"verdict": "disagree", "my_value": "not stated", "evidence": "Follows from representation: no search range is written anywhere; 'not applicable' is only right if native_binary is accepted. Only \"l is random vector ... in the range of [-1, 1]\" (Section 3.1.1) is given, which is not a position bound."},
+    "decode_rule": {"verdict": "agree", "my_value": "not stated", "evidence": "Eqs. 2, 3, 8 and Algorithm 2 give no conversion from continuous update to bit."},
+    "polarity": {"verdict": "agree", "my_value": "1_selected", "evidence": "\"`1' implies that the feature is selected in the subset and `0' otherwise\" (Section 3.1)"},
+    "initialisation": {"verdict": "agree", "my_value": "not stated", "evidence": "\"Create a population of n initial whales\" (Algorithm 2, line 1) - no distribution given"},
+    "fitness_form": {"verdict": "agree", "my_value": "weighted_error_size", "evidence": "Eq. 12 is weighted accuracy plus weighted feature reduction (maximised), the mirror form of alpha*error + beta*size ratio."},
+    "alpha_beta": {"verdict": "agree", "my_value": "not stated", "evidence": "alpha and beta appear only as symbols in Eq. 12; no values in Sections 3-4."},
+    "baseline_random_search": {"verdict": "agree", "my_value": "no", "evidence": "Compared methods: WOA, WOA-T, WOA-R, WOA-CM, ALO, GA, PSO, HGAFS, WFACOFS (Tables 6-7); GA, MA, WFACOFS (Table 10)."},
+    "baseline_symmetric": {"verdict": "agree", "my_value": "yes", "evidence": "GA and PSO columns in Tables 6 and 7 (results \"taken from [23]\", Section 4.3)."},
+    "baseline_all_features": {"verdict": "agree", "my_value": "yes", "evidence": "\"The accuracies obtained without any FS (entire dataset) are also provided\" (Table 9 caption) - microarray datasets only, not the 18 UCI datasets."},
+    "baseline_filter": {"verdict": "agree", "my_value": "no", "evidence": "No stand-alone filter method among compared methods; WFACOFS is a wrapper-filter hybrid."},
+    "encoding_control": {"verdict": "agree", "my_value": "no", "evidence": "No flipped/permuted/randomised encoding or fitness-free test anywhere in Section 4."},
+    "size_reported": {"verdict": "agree", "my_value": "yes", "evidence": "\"Table 7: Average percentage of feature selected by proposed FS methods ... in comparison to some state-of-the-art methods\""},
+    "size_claim": {"verdict": "agree", "my_value": "explicit_fewer", "evidence": "\"the reduction is better than its contemporaries in 13 cases\" (Section 4.3)"},
+    "size_attribution": {"verdict": "agree", "my_value": "algorithm", "evidence": "\"a lower number of average features (for 13 datasets out of 18) shows that the search space is better explored\" (Section 4.3); Section 1 also credits the mRMR local search for pruning features."},
+    "test_on_size": {"verdict": "agree", "my_value": "no", "evidence": "No statistical test in the paper; only box plots and convergence curves of accuracy (Section 4.4)."},
+    "test_on_accuracy": {"verdict": "agree", "my_value": "no", "evidence": "Section 4.4 uses box plots of accuracy only; no hypothesis test reported."},
+    "code_available": {"verdict": "agree", "my_value": "no", "evidence": "No code link or availability statement in the preprint."}
+  },
+  "comments": "Read the arXiv preprint PDF (28 pages) in full; equations checked on rendered pages because symbols are lost in text extraction. The preprint may differ from the published Soft Computing version. The representation/bounds disagreement is a codebook-interpretation point: the paper asserts binary strings but writes continuous WOA updates with no conversion rule, so 'operators act on bits' is not stated (the coder's own note says the same). decode_rule 'not stated' is consistent with my reading. All four real quotes are present at the stated locations."
+}

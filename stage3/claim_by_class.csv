@@ -1,0 +1,7 @@
+derived_class,explicit_fewer,explicit_not_fewer,no_claim,All
+audited_clean,2,0,0,2
+audited_family_other_encoding,3,0,0,3
+dispersion_risk,1,1,0,2
+origin_pull_risk,2,0,0,2
+unaudited,6,1,2,9
+All,14,2,2,18

@@ -1,0 +1,35 @@
+{
+  "key": "O3",
+  "text_read_url": "https://www.mdpi.com/2079-3197/7/1/12/htm",
+  "readable": true,
+  "quotes": {
+    "representation_quote": "found (Section 2.6.1, before Eq. 16; sentence ends 'as follow:')",
+    "bounds_quote": "found (Section 2.3, after Eq. 8: 'In our case, the V max and V min are set at 6 and -6, respectively [12]')",
+    "decode_rule_quote": "found (Eq. 17: 'X = 1, if T(v) > r5; 0, otherwise'; 'where r 5 is a random vector in [0,1]')",
+    "fitness_quote": "found (Section 2.7: 'In this work, the classification error rate obtained by KNN was used for fitness calculation')",
+    "size_claim_quote": "found (Section 3, on Table 1)",
+    "size_attribution_quote": "found (Section 5)"
+  },
+  "fields": {
+    "family": {"verdict": "disagree", "my_value": "hybrid (PSO + DE)", "evidence": "\"the mutation, crossover, and selection operators borrowed from the BDE algorithm were used to enhance the pbest\" (Section 2.6.2). Borderline: the paper itself calls PBPSO \"an improved version of BPSO\" (Section 5)."},
+    "representation": {"verdict": "agree", "my_value": "S_transfer", "evidence": "\"T(v) = 1/(1 + exp(-10(v - 0.5)))\" (Eq. 16), a modified sigmoid applied to the velocity"},
+    "bounds": {"verdict": "agree", "my_value": "[-6,6] as velocity clamp; the position is a bit", "evidence": "\"In our case, the V max and V min are set at 6 and -6, respectively\" (Section 2.3). Stated in the BPSO section; Algorithm 4 lists v max, v min for PBPSO without values."},
+    "decode_rule": {"verdict": "agree", "my_value": "X = 1 if T(v) > r5, else 0; strict >", "evidence": "Eq. 17 (Section 2.6.1)"},
+    "polarity": {"verdict": "agree", "my_value": "1_selected", "evidence": "\"the bit 1 represents the selected feature whereas the bit 0 denotes the unselected feature\" (Section 2.7)"},
+    "initialisation": {"verdict": "agree", "my_value": "uniform_random", "evidence": "\"the initial population of PBPSO was randomly initialized (either 1 or 0)\" (Section 2.6.3). The probability of a 1 is not given, so 'uniform' is the nearest codebook value rather than a stated fact."},
+    "fitness_form": {"verdict": "agree", "my_value": "accuracy_only", "evidence": "\"the classification error rate obtained by KNN was used for fitness calculation\" (Section 2.7); ties go to \"the solution with the smaller number of features\""},
+    "alpha_beta": {"verdict": "agree", "my_value": "not applicable", "evidence": "No weighted size term in the fitness (Section 2.7)."},
+    "baseline_random_search": {"verdict": "agree", "my_value": "no", "evidence": "Compared methods: BPSO, GA, BDE, MBTGA (Section 3)."},
+    "baseline_symmetric": {"verdict": "agree", "my_value": "yes", "evidence": "\"five feature selection methods including BPSO, GA, BDE, MBTGA, and PBPSO were applied\" (Section 3)"},
+    "baseline_all_features": {"verdict": "agree", "my_value": "no", "evidence": "\"Instead of using all 480 features\" is said in Section 3, but no accuracy with all features is reported."},
+    "baseline_filter": {"verdict": "agree", "my_value": "no", "evidence": "Filters (t-test, mRMR) are mentioned only in the Introduction, not compared."},
+    "encoding_control": {"verdict": "agree", "my_value": "no", "evidence": "No flipped/permuted/randomised encoding and no fitness-free test in Section 3."},
+    "size_reported": {"verdict": "agree", "my_value": "yes", "evidence": "\"Table 1 displays the results of feature size and feature reduction rate (FR) of five different feature selection methods\" (Section 3)"},
+    "size_claim": {"verdict": "agree", "my_value": "explicit_fewer", "evidence": "\"PBPSO achieved the smallest feature size and largest FR for all amputee subjects\" (Section 3)"},
+    "size_attribution": {"verdict": "agree", "my_value": "algorithm", "evidence": "\"Fully utilizing these mechanisms allows PBPSO to achieve very high classification performance with a minimal number of features\" (Section 5; mechanisms = pbest guide strategy, dynamic crossover rate). Section 4 adds \"and the modified sigmoid function\"."},
+    "test_on_size": {"verdict": "agree", "my_value": "no", "evidence": "The only test is the t-test on classification performance (Section 3)."},
+    "test_on_accuracy": {"verdict": "agree", "my_value": "yes", "evidence": "\"the t-test was applied to measure the classification performance of the proposed PBPSO against BDE, GA, MBTGA, and BPSO across 11 subjects\" (Section 3)"},
+    "code_available": {"verdict": "agree", "my_value": "no", "evidence": "No code link; only the NinaPro data URL (Section 2.1)."}
+  },
+  "comments": "Read the MDPI open-access HTML in full. All six quotes are present at the stated locations. One disagreement, on a codebook rule: the proposed method applies binary-DE mutation, crossover and selection to stagnant pbest, and the codebook says to code 'hybrid' when two or more families are combined; the coder lists the DE operators in base_algorithm but codes family as PSO. The derived class would be audited_clean either way. Two values are agreed with a caveat: bounds is a velocity clamp stated for BPSO, and 'uniform_random' is stated only as 'randomly initialized (either 1 or 0)'."
+}

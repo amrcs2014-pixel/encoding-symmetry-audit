@@ -1,0 +1,14 @@
+# datasets are public and are not redistributed here; see data/PROVENANCE.md
+data/*
+!data/PROVENANCE.md
+# manuscript drafts, letters and build files stay out of the code repository
+paper/*
+!paper/make_figures_q1.py
+backup_before_*/
+REVIEW_presubmission.md
+soft-computing-research-idea.md
+__pycache__/
+.pytest_cache/
+*.pyc
+desktop.ini
+.claude/

@@ -1,0 +1,35 @@
+{
+  "key": "O10",
+  "text_read_url": "https://www.mdpi.com/2073-431X/10/11/136/htm",
+  "readable": true,
+  "quotes": {
+    "representation_quote": "found (Section 4, first sentence; continues 'for solving the feature selection problem')",
+    "bounds_quote": "no quote to check (coded 'not stated'); confirmed no search range for the moth positions is given",
+    "decode_rule_quote": "found (Eq. 6, Section 4.1.1: '0 If r < TFs(v), 1 If r >= TFs(v)')",
+    "fitness_quote": "found (Eq. 13, Section 4.2)",
+    "size_claim_quote": "found (Section 6; the sentence begins 'The results show that the B-MFO algorithm outperforms ...' and ends ', especially for large medical datasets')",
+    "size_attribution_quote": "found (Section 5.3; the sentence begins 'In addition, in most datasets, the minimum number of features selected by B-MFO shows ...')"
+  },
+  "fields": {
+    "family": {"verdict": "agree", "my_value": "other", "evidence": "\"a binary moth-flame optimization (B-MFO) is proposed\" (Abstract)"},
+    "representation": {"verdict": "agree", "my_value": "several_transfer", "evidence": "\"we compare twelve versions of proposed B-MFO to find the suitable version\" (Section 4.1.3) - S-, V- and U-shaped families"},
+    "bounds": {"verdict": "agree", "my_value": "not stated", "evidence": "Section 3 (Eqs. 1-4), Algorithm 1 and Section 5 give no lower/upper bound for positions."},
+    "decode_rule": {"verdict": "agree", "my_value": "S: x=0 if r < TFs(v), x=1 if r >= TFs(v); V and U: complement if r < TF(v), unchanged if r >= TF(v)", "evidence": "Eqs. 6, 8, 10 (Section 4.1) as printed"},
+    "polarity": {"verdict": "agree", "my_value": "1_selected", "evidence": "\"elements in the vector that can be 0 (not selected) or 1 (selected)\" (Section 4.2)"},
+    "initialisation": {"verdict": "agree", "my_value": "not stated", "evidence": "\"Initializing the moth population.\" (Algorithm 1, line 2) - no distribution given"},
+    "fitness_form": {"verdict": "agree", "my_value": "weighted_error_size", "evidence": "\"Fitness = eta.CE + lambda Nsf/Ntf\" (Eq. 13)"},
+    "alpha_beta": {"verdict": "agree", "my_value": "not stated", "evidence": "\"eta and lambda (1 - eta) demonstrate the significance of classification quality and feature reduction\" (Section 4.2) - no numbers anywhere"},
+    "baseline_random_search": {"verdict": "agree", "my_value": "no", "evidence": "Compared algorithms: BPSO, bGWO, BDA, BSSA (Section 5)."},
+    "baseline_symmetric": {"verdict": "agree", "my_value": "yes", "evidence": "\"four well-known binary metaheuristic algorithms: BPSO [44], bGWO [45], BDA [46], and BSSA [47]\" (Section 5)"},
+    "baseline_all_features": {"verdict": "agree", "my_value": "no", "evidence": "Tables 3-6 hold only BPSO, bGWO, BDA, BSSA, B-MFO columns."},
+    "baseline_filter": {"verdict": "agree", "my_value": "no", "evidence": "No filter method among the compared algorithms (Section 5)."},
+    "encoding_control": {"verdict": "agree", "my_value": "no", "evidence": "Twelve transfer functions are compared; no flipped/permuted/randomised encoding and no fitness-free test."},
+    "size_reported": {"verdict": "agree", "my_value": "yes", "evidence": "\"Avg no. features\" rows per algorithm in Table 3; Figure 4"},
+    "size_claim": {"verdict": "agree", "my_value": "explicit_fewer", "evidence": "\"B-MFO algorithm outperforms other comparative algorithms in terms of classification accuracy and minimizing the number of selected features\" (Section 6)"},
+    "size_attribution": {"verdict": "agree", "my_value": "algorithm", "evidence": "\"the minimum number of features selected by B-MFO shows that B-MFO could avoid the local optima trapping\" (Section 5.3). Mixed: two sentences later the size results are said to \"indicate the significant effect of transfer functions on algorithms' behavior\", which is an encoding attribution."},
+    "test_on_size": {"verdict": "agree", "my_value": "no", "evidence": "Friedman test is on accuracy only (Table 6)."},
+    "test_on_accuracy": {"verdict": "agree", "my_value": "yes", "evidence": "\"The average accuracy gained by B-MFO and comparative algorithms was statistically analyzed by the nonparametric Friedman test\" (Section 5.2)"},
+    "code_available": {"verdict": "agree", "my_value": "no", "evidence": "\"Data Availability Statement: Not applicable.\"; no code link"}
+  },
+  "comments": "Read the MDPI open-access HTML in full. All five real quotes are present at the stated locations. No field disagreements. The one soft point is size_attribution: Section 5.3 credits both the algorithm (avoiding local optima) and, immediately after presenting Figure 4 on feature counts, the transfer functions; the codebook allows one value and the coder's notes record the second. The explicit_fewer claim holds as text although Table 3 shows BDA with fewer features on Pima (3.27 vs 5.27) and Breast-WDBC (2.40 vs 3.23)."
+}

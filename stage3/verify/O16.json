@@ -1,0 +1,111 @@
+{
+  "key": "O16",
+  "text_read_url": "https://scispace.com/pdf/improved-binary-sailfish-optimizer-based-on-adaptive-b-hill-4ewx2d3dbk.pdf (opened in browser pane; text layer read, Tables 2-3 viewed as page image)",
+  "readable": true,
+  "quotes": {
+    "representation_quote": "found (Sec. III.C)",
+    "bounds_quote": "no quote given; no numeric position bounds found in the text",
+    "decode_rule_quote": "found (Eq. 14: 1 if rnd < T(X^d(t)); 0 if rnd >= T(X^d(t)))",
+    "fitness_quote": "found (Eq. 15; printed with a leading down-arrow: 'Fitness = omega*gamma(S) + (1 - omega)|S|/D')",
+    "size_claim_quote": "found (Sec. V, text on Figure 5); paper wording: 'the A-beta-BSF algorithm has selected second lowest number of features'",
+    "size_attribution_quote": "null in record; nothing to check"
+  },
+  "fields": {
+    "family": {
+      "verdict": "agree",
+      "my_value": "hybrid",
+      "evidence": "'we have hybridized SFO with A-beta-HC algorithm and proposed a binary hybrid meta-heuristic' (Sec. VI)"
+    },
+    "representation": {
+      "verdict": "agree",
+      "my_value": "S_transfer",
+      "evidence": "'We have used Sigmoid transfer function, depicted in Figure 1 and expressed by Equation 13.' (Sec. III.C)"
+    },
+    "bounds": {
+      "verdict": "agree",
+      "my_value": "not stated",
+      "evidence": "No search range given for sailfish/sardine positions"
+    },
+    "decode_rule": {
+      "verdict": "agree",
+      "my_value": "1 if rnd < T(x), 0 if rnd >= T(x) (strict <); T(x)=1/(1+e^-x)",
+      "evidence": "Eq. 13-14, Sec. III.C"
+    },
+    "polarity": {
+      "verdict": "agree",
+      "my_value": "1_selected",
+      "evidence": "'1 indicates that corresponding feature is selected and 0 indicates corresponding feature is not selected' (Sec. III.C)"
+    },
+    "initialisation": {
+      "verdict": "agree",
+      "my_value": "other (random, distribution not stated)",
+      "evidence": "'random initialization of the sailfish and sardine population' (Sec. III.C)"
+    },
+    "fitness_form": {
+      "verdict": "agree",
+      "my_value": "weighted_error_size",
+      "evidence": "Eq. 15: Fitness = w*gamma(S) + (1-w)|S|/D"
+    },
+    "alpha_beta": {
+      "verdict": "agree",
+      "my_value": "not stated",
+      "evidence": "'omega in [0, 1] represents weight' (under Eq. 15); no number"
+    },
+    "baseline_random_search": {
+      "verdict": "agree",
+      "my_value": "no",
+      "evidence": "Ten compared methods listed in Sec. V; none is random search"
+    },
+    "baseline_symmetric": {
+      "verdict": "agree",
+      "my_value": "yes",
+      "evidence": "'4 popular meta-heuristic FS methods: GA, PSO, Ant Lion optimizer (ALO), and GSA' (Sec. V)"
+    },
+    "baseline_all_features": {
+      "verdict": "agree",
+      "my_value": "yes",
+      "evidence": "Table 2 has an 'Original' column (accuracy and #features of the full set)"
+    },
+    "baseline_filter": {
+      "verdict": "agree",
+      "my_value": "no",
+      "evidence": "No filter method among the ten"
+    },
+    "encoding_control": {
+      "verdict": "agree",
+      "my_value": "no",
+      "evidence": "No such test"
+    },
+    "size_reported": {
+      "verdict": "agree",
+      "my_value": "yes",
+      "evidence": "Table 5: 'Comparison of number of selected features obtained by proposed FS method with some state-of-the-art FS methods'"
+    },
+    "size_claim": {
+      "verdict": "agree",
+      "my_value": "explicit_not_fewer",
+      "evidence": "'A-beta-BSF algorithm has selected second lowest number of features' (Sec. V); lowest 'in case of 6 datasets'"
+    },
+    "size_attribution": {
+      "verdict": "agree",
+      "my_value": "not applicable",
+      "evidence": "size_claim is not explicit_fewer"
+    },
+    "test_on_size": {
+      "verdict": "agree",
+      "my_value": "no",
+      "evidence": "Wilcoxon only for classification accuracy (Table 6 caption)"
+    },
+    "test_on_accuracy": {
+      "verdict": "agree",
+      "my_value": "yes",
+      "evidence": "'p-values obtained by the Wilcoxon rank-sum test for the classification accuracy' (Table 6 caption)"
+    },
+    "code_available": {
+      "verdict": "agree",
+      "my_value": "yes",
+      "evidence": "'The source code of this work is available in https://github.com/Rangerix/MetaheuristicOptimization.' (Abstract)"
+    }
+  },
+  "comments": "Published IEEE Access PDF read via the SciSpace copy in the browser pane (direct non-browser fetch returned 403; not pursued). Tables 4-6 and Figures 4-5 not inspected as images; captions and text only. Caveats: (1) family 'hybrid' follows the paper's own word, but neither component (Sailfish Optimizer, adaptive beta-hill climbing local search) is one of the codebook's named families, so 'other' is arguable if 'hybrid' is meant for combinations of named families. (2) size_claim is borderline: the text neither says the method selects fewer than competitors overall nor that it does not; 'second lowest' on average plus 'lowest ... in case of 6 datasets' could also be read as a partial explicit_fewer or as no_claim. (3) The initialisation sentence describes SFO in general; distribution not given, so 'not stated' is also defensible."
+}

@@ -1,0 +1,24 @@
+cap: 0 done, 4320 to run
+330/4320 286 s
+660/4320 528 s
+990/4320 772 s
+1320/4320 1066 s
+1650/4320 1298 s
+1980/4320 1524 s
+2310/4320 1790 s
+2640/4320 2046 s
+2970/4320 2264 s
+3300/4320 2549 s
+3630/4320 2850 s
+3960/4320 3102 s
+4290/4320 3345 s
+4620/4320 3395 s
+Data\\Local\\Temp\\joblib_memmapping_folder_15420_0779e36ecba94e9ab5b735f008782eda_ec325ef34453422184ad937697112727': 1, 'C:\\Users\\amr\\AppData\\Local\\Temp\\joblib_memmapping_folder_15420_0779e36ecba94e9ab5b735f008782eda_66a93fba2c2e46a1ba9ff4197131640c': 1}
+  warnings.warn(
+Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py:468: UserWarning: resource_tracker: joblib_memmapping_folder_15420_0779e36ecba94e9ab5b735f008782eda_ec325ef34453422184ad937697112727: FileNotFoundError(2, 'The system cannot find the path specified')
+  warnings.warn('resource_tracker: %s: %r' % (name, e))
+Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py:468: UserWarning: resource_tracker: joblib_memmapping_folder_15420_0779e36ecba94e9ab5b735f008782eda_66a93fba2c2e46a1ba9ff4197131640c: FileNotFoundError(2, 'The system cannot find the path specified')
+  warnings.warn('resource_tracker: %s: %r' % (name, e))
+cap: 4320 done, 0 to run
+cap: 4320 done, 0 to run
+cap: 4320 done, 0 to run

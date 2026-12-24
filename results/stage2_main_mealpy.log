@@ -1,0 +1,60 @@
+[Parallel(n_jobs=-2)]: Using backend LokyBackend with 11 concurrent workers.
+[Parallel(n_jobs=-2)]: Done  28 tasks      | elapsed:  5.5min
+[Parallel(n_jobs=-2)]: Done 178 tasks      | elapsed: 21.5min
+[Parallel(n_jobs=-2)]: Done 428 tasks      | elapsed: 151.5min
+[Parallel(n_jobs=-2)]: Done 778 tasks      | elapsed: 250.6min
+[Parallel(n_jobs=-2)]: Done 1228 tasks      | elapsed: 288.0min
+[Parallel(n_jobs=-2)]: Done 1778 tasks      | elapsed: 341.6min
+[Parallel(n_jobs=-2)]: Done 2428 tasks      | elapsed: 382.1min
+[Parallel(n_jobs=-2)]: Done 2520 out of 2520 | elapsed: 393.2min finished
+2520 runs, 23592 s -> results/stage2_runs_mealpy.csv
+w             0.01                  
+T              100                  
+gmode         flip  rand  shuf   std
+dataset algo                        
+cic     AOA   22.9  17.8  10.9  10.8
+        DE    18.4  19.1  18.5  19.5
+        GWO   20.8  18.0  15.1  14.7
+        HHO   24.1  20.3  21.4  20.0
+        PSO   17.6  18.1  17.4  17.8
+        SCA   22.2  19.7  15.9  16.3
+        WOA   21.4  19.3  23.6  24.8
+ton     AOA   13.9  11.2   8.3   8.1
+        DE    15.1  15.9  15.8  15.8
+        GWO   15.0  13.2   9.2   9.1
+        HHO   19.6  19.2  17.0  18.4
+        PSO   11.7  12.5  12.3  11.8
+        SCA   19.2  16.3  12.5  12.7
+        WOA   19.1  18.8  21.0  21.0
+unsw    AOA   24.8  17.4   8.6   9.1
+        DE    19.3  18.6  19.8  19.7
+        GWO   21.6  18.1  13.0  12.6
+        HHO   24.1  21.0  17.7  18.0
+        PSO   18.4  18.1  17.6  18.5
+        SCA   22.8  19.7  15.1  14.8
+        WOA   18.8  20.8  20.5  18.5
+w              0.01                     
+T               100                     
+gmode          flip   rand   shuf    std
+dataset algo                            
+cic     AOA   0.565  0.563  0.554  0.549
+        DE    0.563  0.562  0.561  0.563
+        GWO   0.564  0.565  0.556  0.563
+        HHO   0.562  0.563  0.558  0.558
+        PSO   0.563  0.562  0.562  0.561
+        SCA   0.565  0.563  0.560  0.558
+        WOA   0.558  0.556  0.556  0.564
+ton     AOA   0.886  0.886  0.882  0.883
+        DE    0.882  0.885  0.884  0.887
+        GWO   0.887  0.885  0.885  0.887
+        HHO   0.882  0.883  0.883  0.882
+        PSO   0.885  0.885  0.885  0.883
+        SCA   0.885  0.886  0.887  0.888
+        WOA   0.883  0.887  0.883  0.885
+unsw    AOA   0.435  0.442  0.472  0.472
+        DE    0.449  0.451  0.446  0.443
+        GWO   0.442  0.452  0.455  0.458
+        HHO   0.434  0.440  0.440  0.437
+        PSO   0.448  0.448  0.445  0.438
+        SCA   0.448  0.448  0.460  0.457
+        WOA   0.439  0.438  0.440  0.443

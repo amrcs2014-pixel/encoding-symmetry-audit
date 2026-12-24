@@ -1,0 +1,111 @@
+{
+  "key": "O13",
+  "text_read_url": "https://www.researchsquare.com/article/rs-28684/v1.pdf (redirects to https://assets-eu.researchsquare.com/files/rs-28684/v1_covered.pdf); full preprint text extracted with pdftotext",
+  "readable": true,
+  "quotes": {
+    "representation_quote": "found (Sec. 2.2.1, paragraph after Eq. 9; Table 1)",
+    "bounds_quote": "no quote given; coder's statement verified: Lb/Ub appear only as symbols in Eq. 5, no numeric bounds anywhere",
+    "decode_rule_quote": "found (Eq. 8). Eq. 9 in the preprint prints both branches as x_i^d(t), as the coder notes",
+    "fitness_quote": "found (Sec. 2.2.2, text under Eq. 10; the leading symbol for the error term is lost in extraction)",
+    "size_claim_quote": "found (Sec. 4): 'MRFOv3 selects the lowest number of features in 15 out of 18 datasets i.e., 83.3% cases.'",
+    "size_attribution_quote": "null in record; nothing to check"
+  },
+  "fields": {
+    "family": {
+      "verdict": "agree",
+      "my_value": "other",
+      "evidence": "Manta Ray Foraging Optimization only (Sec. 2.1-2.2)"
+    },
+    "representation": {
+      "verdict": "agree",
+      "my_value": "several_transfer",
+      "evidence": "'We have used eight transfer functions [22], four S-Shaped and four V-Shaped transfer functions.' (Sec. 2.2.1)"
+    },
+    "bounds": {
+      "verdict": "agree",
+      "my_value": "not stated",
+      "evidence": "Only symbolic 'Lbd and Ubd are lower and upper limits of the dth dimension' (Eq. 5-6)"
+    },
+    "decode_rule": {
+      "verdict": "agree",
+      "my_value": "S: 1 if rand < S(x), else 0 (strict); V: Eq. 9 conditioned on rand < V(x), both branches printed as x(t)",
+      "evidence": "Eq. 8 and Eq. 9, Sec. 2.2.1"
+    },
+    "polarity": {
+      "verdict": "agree",
+      "my_value": "1_selected",
+      "evidence": "'0 represents the corresponding feature not selected and 1 represents selected' (Sec. 2.2.1)"
+    },
+    "initialisation": {
+      "verdict": "agree",
+      "my_value": "not stated",
+      "evidence": "Algorithm 1 has no initialisation step; no text on initial population"
+    },
+    "fitness_form": {
+      "verdict": "agree",
+      "my_value": "weighted_error_size",
+      "evidence": "Eq. 10: Fitness = w*error + (1-w)*|R|/|D| (Sec. 2.2.2)"
+    },
+    "alpha_beta": {
+      "verdict": "agree",
+      "my_value": "not stated",
+      "evidence": "'is weight [19], [0, 1]' (under Eq. 10); no numeric value"
+    },
+    "baseline_random_search": {
+      "verdict": "agree",
+      "my_value": "no",
+      "evidence": "Compared methods are ALO-, GSA- and GWO/WOA-based (Sec. 4)"
+    },
+    "baseline_symmetric": {
+      "verdict": "agree",
+      "my_value": "no",
+      "evidence": "Sec. 4 list: bALO variants, ALO, BGSA, HGSA, HSGW, RSGW, ASGW; no GA or binary PSO"
+    },
+    "baseline_all_features": {
+      "verdict": "agree",
+      "my_value": "yes",
+      "evidence": "Table 3 column 'Without FS'; 'accuracy of the dataset without applying any FS method' (Sec. 3.2)"
+    },
+    "baseline_filter": {
+      "verdict": "agree",
+      "my_value": "no",
+      "evidence": "No filter method compared; bALO-QR/CE are ALO hybrids with rough-set reducts, not filters alone"
+    },
+    "encoding_control": {
+      "verdict": "agree",
+      "my_value": "no",
+      "evidence": "Eight transfer functions are compared, but nothing is flipped/permuted/randomised and no fitness-free test"
+    },
+    "size_reported": {
+      "verdict": "agree",
+      "my_value": "yes",
+      "evidence": "Table 4 (eight MRFO variants, numeric); competitors only as bar charts in Figure 5"
+    },
+    "size_claim": {
+      "verdict": "agree",
+      "my_value": "explicit_fewer",
+      "evidence": "'MRFOv3 selects the lowest number of features in 15 out of 18 datasets' (Sec. 4)"
+    },
+    "size_attribution": {
+      "verdict": "agree",
+      "my_value": "none",
+      "evidence": "No cause given in Sec. 4. Closest: 'shown the impact of transfer functions on ... number of features selected' (Sec. 5), about variants, not competitors"
+    },
+    "test_on_size": {
+      "verdict": "agree",
+      "my_value": "no",
+      "evidence": "Wilcoxon applied only 'in terms of classification accuracy' (Sec. 4, Table 5)"
+    },
+    "test_on_accuracy": {
+      "verdict": "agree",
+      "my_value": "yes",
+      "evidence": "'Wilcoxon signed pair test [34] for all possible pair of the methods' on accuracy (Sec. 4, Table 5)"
+    },
+    "code_available": {
+      "verdict": "agree",
+      "my_value": "no",
+      "evidence": "No code link in the preprint; only 'implemented in Python3'"
+    }
+  },
+  "comments": "Preprint v1 read in full (text layer). Figures 4-5 are images and were not inspected; size values for competitors exist only there. size_attribution 'none' is the stricter reading; a case for 'encoding' could be made from the Sec. 5 sentence on transfer functions, but that sentence does not credit them for beating competitors on size."
+}

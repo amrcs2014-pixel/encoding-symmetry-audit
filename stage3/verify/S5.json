@@ -1,0 +1,111 @@
+{
+  "key": "S5",
+  "text_read_url": "https://www.researchsquare.com/article/rs-1310316/latest.pdf (Research Square preprint v1, posted 2 Feb 2022; full text read)",
+  "readable": true,
+  "quotes": {
+    "representation_quote": "found (Sect. 4.4, sentence introducing Eq. 10)",
+    "bounds_quote": "no quote recorded (nothing to check)",
+    "decode_rule_quote": "no quote recorded (nothing to check)",
+    "fitness_quote": "no quote recorded (nothing to check)",
+    "size_claim_quote": "no quote recorded (nothing to check)",
+    "size_attribution_quote": "no quote recorded (nothing to check)"
+  },
+  "fields": {
+    "family": {
+      "verdict": "agree",
+      "my_value": "other",
+      "evidence": "Butterfly optimization algorithm with inertia weight and opposition-based learning (Sect. 3)"
+    },
+    "representation": {
+      "verdict": "agree",
+      "my_value": "S_transfer",
+      "evidence": "'This paper uses the S-shaped transfer function and is given as follows' (Sect. 4.4, Eq. 10)"
+    },
+    "bounds": {
+      "verdict": "agree",
+      "my_value": "not stated",
+      "evidence": "Sect. 4.4 gives no search range for the feature-selection runs"
+    },
+    "decode_rule": {
+      "verdict": "agree",
+      "my_value": "not stated",
+      "evidence": "Only T(x) is given (Eq. 10); no rule turning T(x) into a bit"
+    },
+    "polarity": {
+      "verdict": "agree",
+      "my_value": "not stated",
+      "evidence": "Only 'the solution space of FS is represented by binary values' (Sect. 4.4)"
+    },
+    "initialisation": {
+      "verdict": "agree",
+      "my_value": "not stated",
+      "evidence": "'an initial population of butterflies are generated' (Sect. 2), no distribution; Fig. 1 flow chart not readable as text"
+    },
+    "fitness_form": {
+      "verdict": "agree",
+      "my_value": "not stated",
+      "evidence": "Sect. 4.4 gives no fitness function and names no classifier; Table 11 reports classification accuracy only"
+    },
+    "alpha_beta": {
+      "verdict": "agree",
+      "my_value": "not stated",
+      "evidence": "No fitness function given"
+    },
+    "baseline_random_search": {
+      "verdict": "agree",
+      "my_value": "no",
+      "evidence": "Compared: ABC, DE, GSA, SCA, SSA, HGWO, CCSA, BOA (Sect. 4.4)"
+    },
+    "baseline_symmetric": {
+      "verdict": "agree",
+      "my_value": "no",
+      "evidence": "No GA or binary PSO; HGWO is a 'hybrid PSO and grey wolf optimizer' (Sect. 4.4), DE is present"
+    },
+    "baseline_all_features": {
+      "verdict": "agree",
+      "my_value": "no",
+      "evidence": "Not in Table 11"
+    },
+    "baseline_filter": {
+      "verdict": "agree",
+      "my_value": "no",
+      "evidence": "Not in Table 11"
+    },
+    "encoding_control": {
+      "verdict": "agree",
+      "my_value": "no",
+      "evidence": "None"
+    },
+    "size_reported": {
+      "verdict": "agree",
+      "my_value": "no",
+      "evidence": "Table 11 is 'in term of classification accuracy' only"
+    },
+    "size_claim": {
+      "verdict": "agree",
+      "my_value": "no_claim",
+      "evidence": "No statement about number of selected features of BBOA versus competitors"
+    },
+    "size_attribution": {
+      "verdict": "agree",
+      "my_value": "not applicable",
+      "evidence": "size_claim is no_claim"
+    },
+    "test_on_size": {
+      "verdict": "agree",
+      "my_value": "no",
+      "evidence": "None"
+    },
+    "test_on_accuracy": {
+      "verdict": "agree",
+      "my_value": "yes (borderline)",
+      "evidence": "'According to the Friedman ranking test results, the BBOA ranked the first' (Sect. 4.4); only average ranks in Table 11, no test statistic or p-value"
+    },
+    "code_available": {
+      "verdict": "agree",
+      "my_value": "no",
+      "evidence": "Only a link to the CEC 2014 benchmark source codes (Sect. 4.2), not the authors' code"
+    }
+  },
+  "comments": "Preprint, not the published version. Feature selection is a short final subsection (4.4); nearly everything about the wrapper is unstated. The single recorded quote is present. test_on_accuracy = yes rests on Friedman average ranks without a p-value. Text says 'Table 7' for the datasets but the table is numbered 10."
+}

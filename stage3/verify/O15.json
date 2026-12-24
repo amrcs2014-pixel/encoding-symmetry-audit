@@ -1,0 +1,111 @@
+{
+  "key": "O15",
+  "text_read_url": "https://ntnu.no/wiki/download/attachments/263422714/Feature%20selection.pdf?api=v2 (publisher PDF; text extracted with pdftotext, Table 3, Eq. 12 and Tables 8-9 checked as rendered page images)",
+  "readable": true,
+  "quotes": {
+    "representation_quote": "found (Sec. IV.B.4, before Eq. 11)",
+    "bounds_quote": "no quote given; verified that no position bounds are stated (Table 3 lists only c1, c2, alpha, omega_max, omega_min)",
+    "decode_rule_quote": "found (Eq. 12, rendered: 1 if N_random <= x_sig; 0 if N_random > x_sig)",
+    "fitness_quote": "found (Eq. 1, Sec. III; the paper typesets it as a*E + b*R/C)",
+    "size_claim_quote": "found (Sec. V.B.3)",
+    "size_attribution_quote": "found (Sec. V.D.1); quote starts mid-sentence: 'the fitness function value, classification accuracy and number of features obtained by BPSO-LSF are better than conventional BPSO algorithm. This is because the Levy flight-based local search operator ...'"
+  },
+  "fields": {
+    "family": {
+      "verdict": "agree",
+      "my_value": "PSO",
+      "evidence": "'improved binary particle swarm optimization (IBPSO)' (Abstract)"
+    },
+    "representation": {
+      "verdict": "agree",
+      "my_value": "S_transfer",
+      "evidence": "'the widely used Sigmoid function is adopted to IBPSO for the solution mappings' (Sec. IV.B.4)"
+    },
+    "bounds": {
+      "verdict": "agree",
+      "my_value": "not stated",
+      "evidence": "No position or velocity range given in text or Table 3"
+    },
+    "decode_rule": {
+      "verdict": "agree",
+      "my_value": "1 if N_random <= x_sig, 0 if N_random > x_sig (non-strict); x_sig = 1/(1+e^-x)",
+      "evidence": "Eq. 11-12, Sec. IV.B.4"
+    },
+    "polarity": {
+      "verdict": "agree",
+      "my_value": "not stated",
+      "evidence": "Solution written as x = (B1,...,Bn) (Eq. 13) without saying what 1 means"
+    },
+    "initialisation": {
+      "verdict": "agree",
+      "my_value": "other (random, distribution not stated)",
+      "evidence": "'initialize the positions and velocities of the particles randomly' (Sec. IV.A, Step 1, conventional PSO)"
+    },
+    "fitness_form": {
+      "verdict": "agree",
+      "my_value": "weighted_error_size",
+      "evidence": "Eq. 1: f_FS = a*E + b*R/C (Sec. III)"
+    },
+    "alpha_beta": {
+      "verdict": "agree",
+      "my_value": "not stated",
+      "evidence": "'a and b are the weights which are used to balance these two objectives' (Sec. III); no numbers, also not in Table 3"
+    },
+    "baseline_random_search": {
+      "verdict": "agree",
+      "my_value": "no",
+      "evidence": "Compared: GA, BFA, BCS, BPSO, BBA (Sec. V.A.3)"
+    },
+    "baseline_symmetric": {
+      "verdict": "agree",
+      "my_value": "yes",
+      "evidence": "'the genetic algorithm (GA), binary firefly algorithm (BFA), binary cuckoo search (BCS), BPSO' (Sec. V.A.3)"
+    },
+    "baseline_all_features": {
+      "verdict": "agree",
+      "my_value": "no",
+      "evidence": "Tables 8-9 list only GA, BFA, BCS, BPSO, BBA, IBPSO"
+    },
+    "baseline_filter": {
+      "verdict": "agree",
+      "my_value": "no",
+      "evidence": "No filter method among compared algorithms"
+    },
+    "encoding_control": {
+      "verdict": "agree",
+      "my_value": "no",
+      "evidence": "Only an ablation of the three improvement factors (Sec. V.D)"
+    },
+    "size_reported": {
+      "verdict": "agree",
+      "my_value": "yes",
+      "evidence": "Tables 8-9: 'Number of selected features obtained by different algorithms'"
+    },
+    "size_claim": {
+      "verdict": "agree",
+      "my_value": "explicit_fewer",
+      "evidence": "'IBPSO obtains the best average number of selected features in half of the datasets (8 of 16)' (Sec. V.B.3)"
+    },
+    "size_attribution": {
+      "verdict": "agree",
+      "my_value": "algorithm",
+      "evidence": "'This is because the Levy flight-based local search operator can extend the searching area' (Sec. V.D.1)"
+    },
+    "test_on_size": {
+      "verdict": "agree",
+      "my_value": "no",
+      "evidence": "Only best/worst/SD/mean reported"
+    },
+    "test_on_accuracy": {
+      "verdict": "agree",
+      "my_value": "no",
+      "evidence": "No statistical test anywhere in Sec. V"
+    },
+    "code_available": {
+      "verdict": "agree",
+      "my_value": "no",
+      "evidence": "No code link; 'implemented by Python' only"
+    }
+  },
+  "comments": "Full text read. Two caveats, neither changing the value: (1) the initialisation sentence describes conventional PSO (Sec. IV.A); Algorithm 1 for IBPSO only says 'Define and initialize the related parameters', so 'not stated' would also be defensible. (2) The size attribution comes from the ablation of BPSO-LSF versus BPSO on four datasets (Sec. V.D.1), not from the paragraph that makes the size claim for IBPSO versus competitors (Sec. V.B.3), which gives no cause; under a strict reading the value would be 'none'. Tables 4-7 not inspected as images."
+}

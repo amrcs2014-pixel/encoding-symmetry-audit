@@ -1,0 +1,111 @@
+{
+  "key": "S7",
+  "text_read_url": "https://www.researchsquare.com/article/rs-611446/v1.pdf (Research Square preprint v1; full text read)",
+  "readable": true,
+  "quotes": {
+    "representation_quote": "found (Sect. 3, sentence before Eq. 4)",
+    "bounds_quote": "found (Sect. 3.3 Parameters Initialization)",
+    "decode_rule_quote": "found (Eq. 4; the symbol in the PDF is the non-strict 'greater than or equal' sign)",
+    "fitness_quote": "found (Sect. 3.2, before Eq. 6)",
+    "size_claim_quote": "no quote recorded (nothing to check)",
+    "size_attribution_quote": "no quote recorded (nothing to check)"
+  },
+  "fields": {
+    "family": {
+      "verdict": "agree",
+      "my_value": "other",
+      "evidence": "Salp swarm algorithm with logistic chaotic map on r2 (Sect. 3, 3.1)"
+    },
+    "representation": {
+      "verdict": "agree",
+      "my_value": "S_transfer",
+      "evidence": "'to convert into a discrete version, we applied sigmoid transfer function' (Sect. 3)"
+    },
+    "bounds": {
+      "verdict": "agree",
+      "my_value": "[0,1]",
+      "evidence": "'The lower boundary and upper boundary values are initialized to 0 and 1 respectively.' (Sect. 3.3)"
+    },
+    "decode_rule": {
+      "verdict": "agree",
+      "my_value": "x = 1 if s(x) >= r4, else 0; s(x) = 1/(1+e^-x); r4 uniform in [0,1]; non-strict",
+      "evidence": "Eq. 4 and 'r4 is a random number uniformly sampled from the interval [0, 1]' (Sect. 3)"
+    },
+    "polarity": {
+      "verdict": "agree",
+      "my_value": "1_selected",
+      "evidence": "'1 represents the presence of feature and 0 vice versa' (Sect. 3)"
+    },
+    "initialisation": {
+      "verdict": "agree",
+      "my_value": "other (random, distribution not stated)",
+      "evidence": "'The salp swarm algorithm starts with random initialization of salp positions.' (Sect. 3.3)"
+    },
+    "fitness_form": {
+      "verdict": "agree",
+      "my_value": "other",
+      "evidence": "AUC only (Eq. 6), no size term: 'the error is measured using AUC as a fitness function' (Sect. 3.2). Not classification accuracy, so 'other' rather than accuracy_only"
+    },
+    "alpha_beta": {
+      "verdict": "agree",
+      "my_value": "not applicable",
+      "evidence": "No weighted fitness"
+    },
+    "baseline_random_search": {
+      "verdict": "agree",
+      "my_value": "no",
+      "evidence": "Compared: C4.5, AdaBoost, CSSA-C4.5, SSA, SMOTEBoost, EasyEnsemble, RUSBoost (Sect. 4.3)"
+    },
+    "baseline_symmetric": {
+      "verdict": "agree",
+      "my_value": "no",
+      "evidence": "No GA or PSO among compared methods"
+    },
+    "baseline_all_features": {
+      "verdict": "agree",
+      "my_value": "yes",
+      "evidence": "'the algorithm with feature selection performed better, which means that CSSA-Adaboost is better than Adaboost and C4.5' (Sect. 4.3, Tables 3-4)"
+    },
+    "baseline_filter": {
+      "verdict": "agree",
+      "my_value": "no",
+      "evidence": "None"
+    },
+    "encoding_control": {
+      "verdict": "agree",
+      "my_value": "no",
+      "evidence": "None"
+    },
+    "size_reported": {
+      "verdict": "agree",
+      "my_value": "no",
+      "evidence": "No table or text gives the number of selected features"
+    },
+    "size_claim": {
+      "verdict": "agree",
+      "my_value": "no_claim",
+      "evidence": "Only a goal statement ('with a minimal number of features selected', Sect. 3.2) and 'by eliminating redundant and unrelated features, CSSA optimization improves accuracy'; no comparison of subset size"
+    },
+    "size_attribution": {
+      "verdict": "agree",
+      "my_value": "not applicable",
+      "evidence": "size_claim is no_claim"
+    },
+    "test_on_size": {
+      "verdict": "agree",
+      "my_value": "no",
+      "evidence": "None"
+    },
+    "test_on_accuracy": {
+      "verdict": "agree",
+      "my_value": "no",
+      "evidence": "No statistical test in Sect. 4.3"
+    },
+    "code_available": {
+      "verdict": "agree",
+      "my_value": "no",
+      "evidence": "Only a link to the KEEL dataset repository"
+    }
+  },
+  "comments": "Preprint v1, not the published version. All four recorded quotes present; Eq. 4 comparison sign checked in the PDF character stream and is non-strict. No field disagreement. Note Sect. 3.4 says 'SSA algorithm is used to optimize the weights of the weak classifier', which sits oddly with the feature-selection description elsewhere (relevant to eligibility, not to the coded fields)."
+}

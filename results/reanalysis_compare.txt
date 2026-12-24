@@ -1,0 +1,424 @@
+analyse_stage8.py:37: FutureWarning: DataFrameGroupBy.apply operated on the grouping columns. This behavior is deprecated, and in a future version of pandas the grouping columns will be excluded from the operation. Either pass `include_groups=False` to exclude the groupings or explicitly select the grouping columns after groupby to silence this warning.
+  print(c.groupby([c.dataset.isin(IDS), "algo", "gmode"]).apply(lambda x: (100 * x["size"] / x.D).mean()).unstack().round(1))
+
+### stage2: 81 cells, largest change of a gap 0.0025, significant 4 -> 5, status changed in 1
+dataset    w   T algo versus  macro_f1_gap_old  macro_f1_gap_new  p_macro_f1_holm_old  p_macro_f1_holm_new
+    cic 0.01 100  AOA   flip            0.0141            0.0134               0.0027               0.0062
+    cic 0.01 100  SCA   flip            0.0201            0.0191               0.0030               0.0022
+   unsw 0.01 100  AOA   flip           -0.0319           -0.0309               0.0015               0.0002
+   unsw 0.01 100  AOA   rand           -0.0253           -0.0246               0.1203               0.0293
+   unsw 0.01 100  SCA   flip           -0.0276           -0.0261               0.0024               0.0062
+
+### stage2_mealpy: 63 cells, largest change of a gap 0.0021, significant 3 -> 3, status changed in 0
+dataset    w   T algo versus  macro_f1_gap_old  macro_f1_gap_new  p_macro_f1_holm_old  p_macro_f1_holm_new
+    cic 0.01 100  AOA   flip            0.0167            0.0165               0.0255               0.0255
+   unsw 0.01 100  AOA   flip           -0.0377           -0.0358               0.0000               0.0000
+   unsw 0.01 100  AOA   rand           -0.0303           -0.0285               0.0005               0.0035
+
+### stage2_sweep: 81 cells, largest change of a gap 0.0032, significant 9 -> 9, status changed in 2
+dataset    w   T algo versus  macro_f1_gap_old  macro_f1_gap_new  p_macro_f1_holm_old  p_macro_f1_holm_new
+    cic 0.00 100  AOA   flip            0.0150            0.0144               0.0084               0.0074
+    cic 0.00 100  SCA   flip            0.0241            0.0238               0.0002               0.0002
+    cic 0.10 100  AOA   flip            0.0209            0.0201               0.0174               0.0140
+    cic 0.10 100  SCA   flip            0.0325            0.0305               0.0001               0.0001
+   unsw 0.00 100  AOA   flip           -0.0297           -0.0311               0.0076               0.0054
+   unsw 0.00 100  SCA   flip           -0.0228           -0.0221               0.0007               0.0010
+   unsw 0.01  30  AOA   flip           -0.0260           -0.0259               0.0010               0.0010
+   unsw 0.01  30  SCA   flip           -0.0220           -0.0217               0.0405               0.0803
+   unsw 0.10 100  AOA   flip           -0.0207           -0.0210               0.0737               0.0054
+   unsw 0.10 100  SCA   flip           -0.0211           -0.0206               0.0340               0.0252
+
+### stage2 worst recall: 81 cells, largest change of a gap 0.0114, significant 0 -> 0, status changed in 0
+Empty DataFrame
+Columns: [dataset, w, T, algo, versus, worst_recall_gap_old, worst_recall_gap_new, p_worst_recall_holm_old, p_worst_recall_holm_new]
+Index: []
+
+### stage2 minus mi_f1: 36 cells, largest change of a gap 0.0026, significant 23 -> 25, status changed in 2
+dataset    w   T   algo  minus_mi_f1_old  minus_mi_f1_new  p_mi_f1_holm_old  p_mi_f1_holm_new
+    cic 0.01 100    AOA           0.0331           0.0340            0.0000            0.0000
+    cic 0.01 100   BPSO           0.0283           0.0292            0.0000            0.0000
+    cic 0.01 100     DE           0.0278           0.0283            0.0000            0.0000
+    cic 0.01 100     GA           0.0312           0.0322            0.0000            0.0000
+    cic 0.01 100    GWO           0.0367           0.0372            0.0000            0.0000
+    cic 0.01 100    HHO           0.0234           0.0237            0.0000            0.0000
+    cic 0.01 100    PSO           0.0282           0.0284            0.0000            0.0000
+    cic 0.01 100     RS           0.0227           0.0230            0.0001            0.0000
+    cic 0.01 100 RS-p12           0.0221           0.0221            0.0008            0.0016
+    cic 0.01 100 RS-p25           0.0217           0.0229            0.0000            0.0000
+    cic 0.01 100    SCA           0.0261           0.0281            0.0005            0.0000
+    cic 0.01 100    WOA           0.0242           0.0246            0.0000            0.0000
+    ton 0.01 100    AOA           0.0119           0.0127            0.0143            0.0067
+    ton 0.01 100     DE           0.0104           0.0104            0.0139            0.0113
+    ton 0.01 100     GA           0.0098           0.0116            0.0222            0.0015
+    ton 0.01 100    GWO           0.0140           0.0143            0.0008            0.0008
+    ton 0.01 100    HHO           0.0077           0.0077            0.0700            0.0484
+    ton 0.01 100    PSO           0.0101           0.0117            0.0743            0.0112
+    ton 0.01 100     RS           0.0078           0.0079            0.0078            0.0076
+    ton 0.01 100    SCA           0.0121           0.0121            0.0016            0.0019
+   unsw 0.01 100   BPSO           0.0352           0.0340            0.0000            0.0000
+   unsw 0.01 100     DE           0.0304           0.0301            0.0012            0.0008
+   unsw 0.01 100     GA           0.0304           0.0299            0.0000            0.0000
+   unsw 0.01 100    GWO           0.0267           0.0293            0.0006            0.0002
+   unsw 0.01 100     RS           0.0332           0.0329            0.0001            0.0001
+
+### stage2 minus rand_f1: 36 cells, largest change of a gap 0.0089, significant 36 -> 36, status changed in 0
+dataset    w   T   algo  minus_rand_f1_old  minus_rand_f1_new  p_rand_f1_holm_old  p_rand_f1_holm_new
+    cic 0.01 100    AOA             0.0596             0.0600                 0.0                 0.0
+    cic 0.01 100   BPSO             0.0372             0.0379                 0.0                 0.0
+    cic 0.01 100     DE             0.0360             0.0364                 0.0                 0.0
+    cic 0.01 100     GA             0.0365             0.0374                 0.0                 0.0
+    cic 0.01 100    GWO             0.0530             0.0533                 0.0                 0.0
+    cic 0.01 100    HHO             0.0293             0.0295                 0.0                 0.0
+    cic 0.01 100    PSO             0.0348             0.0348                 0.0                 0.0
+    cic 0.01 100     RS             0.0238             0.0242                 0.0                 0.0
+    cic 0.01 100 RS-p12             0.0717             0.0713                 0.0                 0.0
+    cic 0.01 100 RS-p25             0.0422             0.0430                 0.0                 0.0
+    cic 0.01 100    SCA             0.0608             0.0630                 0.0                 0.0
+    cic 0.01 100    WOA             0.0285             0.0287                 0.0                 0.0
+    ton 0.01 100    AOA             0.3016             0.2927                 0.0                 0.0
+    ton 0.01 100   BPSO             0.2390             0.2311                 0.0                 0.0
+    ton 0.01 100     DE             0.2211             0.2128                 0.0                 0.0
+    ton 0.01 100     GA             0.2482             0.2434                 0.0                 0.0
+    ton 0.01 100    GWO             0.2721             0.2641                 0.0                 0.0
+    ton 0.01 100    HHO             0.1170             0.1129                 0.0                 0.0
+    ton 0.01 100    PSO             0.1276             0.1225                 0.0                 0.0
+    ton 0.01 100     RS             0.0628             0.0607                 0.0                 0.0
+    ton 0.01 100 RS-p12             0.2904             0.2860                 0.0                 0.0
+    ton 0.01 100 RS-p25             0.1446             0.1388                 0.0                 0.0
+    ton 0.01 100    SCA             0.3037             0.2953                 0.0                 0.0
+    ton 0.01 100    WOA             0.0958             0.0926                 0.0                 0.0
+   unsw 0.01 100    AOA             0.1229             0.1220                 0.0                 0.0
+   unsw 0.01 100   BPSO             0.0591             0.0581                 0.0                 0.0
+   unsw 0.01 100     DE             0.0472             0.0470                 0.0                 0.0
+   unsw 0.01 100     GA             0.0514             0.0509                 0.0                 0.0
+   unsw 0.01 100    GWO             0.0803             0.0813                 0.0                 0.0
+   unsw 0.01 100    HHO             0.0369             0.0374                 0.0                 0.0
+   unsw 0.01 100    PSO             0.0333             0.0336                 0.0                 0.0
+   unsw 0.01 100     RS             0.0526             0.0527                 0.0                 0.0
+   unsw 0.01 100 RS-p12             0.1351             0.1345                 0.0                 0.0
+   unsw 0.01 100 RS-p25             0.0953             0.0930                 0.0                 0.0
+   unsw 0.01 100    SCA             0.1194             0.1178                 0.0                 0.0
+   unsw 0.01 100    WOA             0.0514             0.0521                 0.0                 0.0
+
+### stage2 minus full_f1: 36 cells, largest change of a gap 0.0026, significant 14 -> 16, status changed in 2
+dataset    w   T   algo  minus_full_f1_old  minus_full_f1_new  p_full_f1_holm_old  p_full_f1_holm_new
+    cic 0.01 100    AOA            -0.0147            -0.0138              0.0012              0.0030
+    cic 0.01 100 RS-p12            -0.0366            -0.0367              0.0000              0.0000
+    cic 0.01 100 RS-p25            -0.0241            -0.0234              0.0000              0.0000
+    cic 0.01 100    SCA            -0.0218            -0.0195              0.0002              0.0004
+    ton 0.01 100     GA             0.0078             0.0096              0.0868              0.0096
+    ton 0.01 100    PSO             0.0064             0.0081              0.3672              0.0497
+    ton 0.01 100     RS             0.0078             0.0079              0.0106              0.0101
+   unsw 0.01 100    AOA             0.0449             0.0437              0.0000              0.0000
+   unsw 0.01 100   BPSO             0.0298             0.0287              0.0001              0.0003
+   unsw 0.01 100     DE             0.0246             0.0247              0.0012              0.0012
+   unsw 0.01 100     GA             0.0260             0.0253              0.0001              0.0002
+   unsw 0.01 100    GWO             0.0377             0.0384              0.0009              0.0005
+   unsw 0.01 100     RS             0.0316             0.0314              0.0000              0.0000
+   unsw 0.01 100 RS-p12             0.0390             0.0389              0.0000              0.0000
+   unsw 0.01 100 RS-p25             0.0347             0.0321              0.0001              0.0002
+   unsw 0.01 100    SCA             0.0405             0.0389              0.0000              0.0000
+
+### stage2 F1 minus RS: 36 cells, largest change of a gap 0.0024, significant 4 -> 3, status changed in 1
+dataset    w   T   algo  macro_f1_minus_RS_old  macro_f1_minus_RS_new  p_macro_f1_RS_holm_old  p_macro_f1_RS_holm_new
+    cic 0.01 100 RS-p12                -0.0287                -0.0291                  0.0000                  0.0001
+    cic 0.01 100 RS-p25                -0.0162                -0.0159                  0.0118                  0.0107
+    ton 0.01 100 RS-p12                -0.0112                -0.0111                  0.0004                  0.0003
+   unsw 0.01 100    PSO                -0.0187                -0.0183                  0.0370                  0.0606
+
+### stage2 F1 minus RS-p25: 36 cells, largest change of a gap 0.0033, significant 9 -> 11, status changed in 2
+dataset    w   T   algo  macro_f1_minus_RS-p25_old  macro_f1_minus_RS-p25_new  p_macro_f1_RS-p25_holm_old  p_macro_f1_RS-p25_holm_new
+    cic 0.01 100    AOA                     0.0095                     0.0096                      0.0614                      0.0350
+    cic 0.01 100   BPSO                     0.0186                     0.0188                      0.0024                      0.0007
+    cic 0.01 100     DE                     0.0196                     0.0194                      0.0007                      0.0006
+    cic 0.01 100     GA                     0.0198                     0.0201                      0.0014                      0.0006
+    cic 0.01 100    GWO                     0.0174                     0.0173                      0.0190                      0.0197
+    cic 0.01 100    PSO                     0.0184                     0.0179                      0.0110                      0.0129
+    cic 0.01 100     RS                     0.0162                     0.0159                      0.0110                      0.0100
+    cic 0.01 100    WOA                     0.0194                     0.0191                      0.0001                      0.0002
+    ton 0.01 100 RS-p12                    -0.0069                    -0.0074                      0.1153                      0.0395
+   unsw 0.01 100    HHO                    -0.0238                    -0.0214                      0.0190                      0.0238
+   unsw 0.01 100    PSO                    -0.0218                    -0.0190                      0.0110                      0.0207
+
+### stage2 F1 minus RS-p12: 36 cells, largest change of a gap 0.0025, significant 18 -> 22, status changed in 4
+dataset    w   T   algo  macro_f1_minus_RS-p12_old  macro_f1_minus_RS-p12_new  p_macro_f1_RS-p12_holm_old  p_macro_f1_RS-p12_holm_new
+    cic 0.01 100    AOA                     0.0220                     0.0229                      0.0017                      0.0013
+    cic 0.01 100   BPSO                     0.0311                     0.0321                      0.0000                      0.0000
+    cic 0.01 100     DE                     0.0321                     0.0326                      0.0000                      0.0000
+    cic 0.01 100     GA                     0.0323                     0.0333                      0.0000                      0.0000
+    cic 0.01 100    GWO                     0.0299                     0.0305                      0.0002                      0.0002
+    cic 0.01 100    HHO                     0.0277                     0.0282                      0.0001                      0.0001
+    cic 0.01 100    PSO                     0.0309                     0.0311                      0.0000                      0.0001
+    cic 0.01 100     RS                     0.0287                     0.0291                      0.0000                      0.0001
+    cic 0.01 100    SCA                     0.0148                     0.0171                      0.1130                      0.0417
+    cic 0.01 100    WOA                     0.0319                     0.0323                      0.0000                      0.0000
+    ton 0.01 100    AOA                     0.0073                     0.0078                      0.0896                      0.0275
+    ton 0.01 100   BPSO                     0.0095                     0.0093                      0.0470                      0.0360
+    ton 0.01 100     DE                     0.0094                     0.0091                      0.0166                      0.0162
+    ton 0.01 100     GA                     0.0112                     0.0128                      0.0051                      0.0002
+    ton 0.01 100    GWO                     0.0105                     0.0107                      0.0010                      0.0004
+    ton 0.01 100    PSO                     0.0099                     0.0113                      0.0521                      0.0066
+    ton 0.01 100     RS                     0.0112                     0.0111                      0.0003                      0.0002
+    ton 0.01 100 RS-p25                     0.0069                     0.0074                      0.0652                      0.0275
+    ton 0.01 100    SCA                     0.0083                     0.0080                      0.0171                      0.0275
+    ton 0.01 100    WOA                     0.0086                     0.0093                      0.0478                      0.0157
+   unsw 0.01 100    HHO                    -0.0281                    -0.0282                      0.0008                      0.0001
+   unsw 0.01 100    PSO                    -0.0261                    -0.0258                      0.0002                      0.0003
+
+### stage5 variants: 54 cells, largest change of a gap 0.0023, significant 4 -> 4, status changed in 0
+dataset     algo versus  macro_f1_gap_old  macro_f1_gap_new  p_macro_f1_holm_old  p_macro_f1_holm_new
+    cic    bGWO1   flip           -0.0171           -0.0172               0.0107               0.0051
+   unsw  BHHO-S1   flip            0.0231            0.0236               0.0058               0.0023
+   unsw QBHHO-Q4   flip           -0.0381           -0.0361               0.0000               0.0000
+   unsw QBHHO-Q4   rand           -0.0290           -0.0276               0.0003               0.0016
+
+### UCI cells: 390 cells, largest change of a gap 0.0106, significant 36 -> 36, status changed in 0
+   dataset     algo versus  macro_f1_gap_old  macro_f1_gap_new  p_macro_f1_holm_old  p_macro_f1_holm_new
+arrhythmia      GWO   flip           -0.0800           -0.0800               0.0111               0.0111
+arrhythmia QBHHO-Q4   flip           -0.1065           -0.1067               0.0000               0.0000
+arrhythmia QBHHO-Q4   rand           -0.0907           -0.0909               0.0007               0.0007
+arrhythmia      SCA   flip           -0.0807           -0.0809               0.0045               0.0045
+arrhythmia    bGWO2   flip           -0.0709           -0.0709               0.0178               0.0179
+ionosphere      SCA   flip           -0.0456           -0.0492               0.0001               0.0002
+ionosphere    bGWO1   flip            0.0591            0.0591               0.0483               0.0483
+   landsat      AOA   flip            0.0088            0.0089               0.0087               0.0087
+   landsat      SCA   flip            0.0115            0.0116               0.0111               0.0111
+   landsat    bGWO1   flip           -0.0113           -0.0113               0.0012               0.0012
+     musk1 QBHHO-Q4   flip            0.0340            0.0340               0.0141               0.0141
+     musk1 QBHHO-Q4   rand            0.0316            0.0316               0.0159               0.0159
+     musk1    bGWO1   flip           -0.0313           -0.0313               0.0355               0.0355
+   semeion      AOA   flip            0.0303            0.0303               0.0000               0.0000
+   semeion      AOA   rand            0.0185            0.0185               0.0489               0.0489
+   semeion  BHHO-S1   rand           -0.0137           -0.0137               0.0489               0.0489
+   semeion      GWO   flip            0.0262            0.0262               0.0001               0.0001
+   semeion QBHHO-Q4   flip            0.0236            0.0236               0.0019               0.0019
+   semeion      SCA   flip            0.0382            0.0382               0.0000               0.0000
+   semeion    bGWO1   flip           -0.0478           -0.0478               0.0000               0.0000
+   semeion    bGWO1   rand           -0.0150           -0.0150               0.0125               0.0125
+   semeion    bGWO2   flip            0.0371            0.0371               0.0000               0.0000
+   semeion    bGWO2   rand            0.0253            0.0253               0.0000               0.0000
+   soybean      SCA   flip            0.0505            0.0477               0.0159               0.0253
+    splice      AOA   flip           -0.0630           -0.0630               0.0000               0.0000
+    splice      AOA   rand           -0.0465           -0.0465               0.0019               0.0019
+    splice  BHHO-S1   flip            0.0377            0.0376               0.0012               0.0012
+    splice      GWO   flip           -0.0508           -0.0509               0.0000               0.0000
+    splice      GWO   rand           -0.0438           -0.0438               0.0000               0.0000
+    splice QBHHO-Q4   flip           -0.0867           -0.0897               0.0000               0.0000
+    splice QBHHO-Q4   rand           -0.0705           -0.0734               0.0000               0.0000
+    splice      SCA   flip           -0.0917           -0.0918               0.0000               0.0000
+    splice      SCA   rand           -0.0753           -0.0754               0.0000               0.0000
+    splice    bGWO1   flip            0.0665            0.0665               0.0000               0.0000
+    splice    bGWO2   flip           -0.0684           -0.0684               0.0000               0.0000
+    splice    bGWO2   rand           -0.0491           -0.0491               0.0000               0.0000
+
+### sparse RS: 26 cells, largest change of a gap 0.0070, significant 11 -> 10, status changed in 1
+    dataset   algo  gap_old  gap_new  p_holm_old  p_holm_new
+dermatology RS-p12  -0.0299  -0.0316      0.0127      0.0197
+ ionosphere RS-p12   0.0348   0.0358      0.0410      0.0402
+    soybean RS-p25  -0.0488  -0.0449      0.0262      0.0752
+    soybean RS-p12  -0.1158  -0.1088      0.0000      0.0000
+    landsat RS-p25  -0.0079  -0.0079      0.0317      0.0336
+    landsat RS-p12  -0.0138  -0.0138      0.0000      0.0000
+      sonar RS-p12  -0.0661  -0.0661      0.0113      0.0113
+      musk1 RS-p12  -0.0427  -0.0427      0.0003      0.0003
+    semeion RS-p25  -0.0362  -0.0362      0.0000      0.0000
+    semeion RS-p12  -0.0869  -0.0869      0.0000      0.0000
+ arrhythmia RS-p12   0.0625   0.0625      0.0005      0.0005
+
+### pulled vs RS: 65 cells, largest change of a gap 0.0122, significant 5 -> 5, status changed in 0
+ algo dataset  gap_old  gap_new  p_holm_old  p_holm_new
+  GWO  splice   0.0180   0.0180      0.0069      0.0069
+  GWO semeion   0.0150   0.0150      0.0004      0.0004
+  SCA semeion   0.0167   0.0167      0.0035      0.0035
+bGWO2  splice   0.0171   0.0171      0.0281      0.0255
+bGWO2 semeion   0.0151   0.0151      0.0015      0.0015
+
+### pulled vs RS-p12: 65 cells, largest change of a gap 0.0088, significant 19 -> 19, status changed in 0
+    algo dataset  gap_old  gap_new  p_holm_old  p_holm_new
+     GWO soybean   0.1401   0.1312      0.0000      0.0000
+     GWO landsat   0.0095   0.0096      0.0179      0.0179
+     GWO   musk1   0.0387   0.0387      0.0030      0.0030
+     GWO  splice   0.0769   0.0770      0.0000      0.0000
+     GWO semeion   0.0757   0.0757      0.0000      0.0000
+     SCA soybean   0.0862   0.0814      0.0000      0.0000
+     SCA  splice   0.0911   0.0913      0.0000      0.0000
+     SCA semeion   0.0654   0.0654      0.0000      0.0000
+     AOA soybean   0.1160   0.1122      0.0000      0.0000
+     AOA  splice   0.0662   0.0663      0.0000      0.0000
+     AOA semeion   0.0643   0.0643      0.0000      0.0000
+QBHHO-Q4 soybean   0.1199   0.1151      0.0000      0.0000
+QBHHO-Q4  splice   0.0893   0.0924      0.0000      0.0000
+QBHHO-Q4 semeion   0.0745   0.0745      0.0000      0.0000
+   bGWO2 soybean   0.1228   0.1152      0.0000      0.0000
+   bGWO2 landsat   0.0126   0.0127      0.0001      0.0001
+   bGWO2   musk1   0.0412   0.0412      0.0000      0.0000
+   bGWO2  splice   0.0935   0.0936      0.0000      0.0000
+   bGWO2 semeion   0.0649   0.0649      0.0000      0.0000
+
+### pulled vs RS-p25: 65 cells, largest change of a gap 0.0057, significant 13 -> 12, status changed in 1
+    algo    dataset  gap_old  gap_new  p_holm_old  p_holm_new
+     GWO    soybean   0.0730   0.0673      0.0001      0.0014
+     GWO     splice   0.0599   0.0599      0.0000      0.0000
+     GWO    semeion   0.0250   0.0250      0.0001      0.0001
+     GWO arrhythmia   0.0615   0.0615      0.0394      0.0401
+     SCA     splice   0.0741   0.0742      0.0000      0.0000
+     AOA     splice   0.0492   0.0492      0.0012      0.0012
+QBHHO-Q4    soybean   0.0528   0.0512      0.0394      0.0471
+QBHHO-Q4     splice   0.0724   0.0753      0.0000      0.0000
+QBHHO-Q4    semeion   0.0237   0.0237      0.0077      0.0077
+QBHHO-Q4 arrhythmia   0.0807   0.0809      0.0000      0.0000
+   bGWO2    soybean   0.0558   0.0513      0.0156      0.0504
+   bGWO2     splice   0.0765   0.0765      0.0000      0.0000
+   bGWO2    semeion   0.0141   0.0141      0.0020      0.0020
+
+### variants-RS3000: 18 cells, largest change of a gap 0.0019, significant 4 -> 4, status changed in 0
+dataset      algo  gap_old  gap_new  p_holm_old  p_holm_new
+   unsw   BAOA-S1  -0.0176  -0.0174      0.0170      0.0185
+   unsw BAOA-S1LF  -0.0206  -0.0203      0.0004      0.0008
+   unsw  QBHHO-Q4   0.0209   0.0190      0.0074      0.0181
+   unsw     bGWO1  -0.0213  -0.0211      0.0004      0.0006
+
+### variants(flip)-RS3000: 18 cells, largest change of a gap 0.0017, significant 1 -> 1, status changed in 0
+dataset     algo  gap_old  gap_new  p_holm_old  p_holm_new
+   unsw QBHHO-Q4  -0.0172  -0.0171      0.0009      0.0016
+
+### variants(rand)-RS3000: 18 cells, largest change of a gap 0.0010, significant 0 -> 0, status changed in 0
+Empty DataFrame
+Columns: [dataset, algo, gap_old, gap_new, p_holm_old, p_holm_new]
+Index: []
+
+### HHfamily-RS4260 ids: 9 cells, largest change of a gap 0.0022, significant 1 -> 1, status changed in 0
+dataset     algo  gap_old  gap_new  p_holm_old  p_holm_new
+   unsw QBHHO-Q4   0.0314   0.0292         0.0         0.0
+
+### HHfamily-RS4260 uci: 39 cells, largest change of a gap 0.0066, significant 4 -> 4, status changed in 0
+   dataset     algo  gap_old  gap_new  p_holm_old  p_holm_new
+arrhythmia QBHHO-Q4   0.1003   0.1005      0.0000      0.0000
+   semeion  BHHO-S1   0.0160   0.0160      0.0001      0.0001
+    splice QBHHO-Q4   0.0832   0.0861      0.0000      0.0000
+      wdbc QBHHO-Q4  -0.0103  -0.0103      0.0172      0.0172
+
+### RS4260-RS3000 means: 3 cells, largest change of a gap 0.0002, significant 0 -> 0, status changed in 0
+Empty DataFrame
+Columns: [dataset, algo, gap_old, gap_new, p_holm_old, p_holm_new]
+Index: []
+
+### symmetric box, 5-NN F1
+   dataset algo versus  macro_f1_gap  p_macro_f1_holm  p_size_holm  p_fitness_holm
+0      cic  AOA   flip        0.0006              1.0       1.0000             1.0
+1      cic  AOA   rand        0.0000              1.0       1.0000             1.0
+2      cic  GWO   flip        0.0015              1.0       1.0000             1.0
+3      cic  GWO   rand        0.0002              1.0       1.0000             1.0
+4      cic  HHO   flip        0.0069              1.0       0.8795             1.0
+5      cic  HHO   rand        0.0059              1.0       1.0000             1.0
+6      cic  SCA   flip       -0.0012              1.0       1.0000             1.0
+7      cic  SCA   rand       -0.0036              1.0       1.0000             1.0
+8      cic  WOA   flip       -0.0018              1.0       1.0000             1.0
+9      cic  WOA   rand       -0.0002              1.0       0.1039             1.0
+10     ton  AOA   flip        0.0020              1.0       1.0000             1.0
+11     ton  AOA   rand        0.0030              1.0       1.0000             1.0
+12     ton  GWO   flip        0.0013              1.0       1.0000             1.0
+13     ton  GWO   rand       -0.0021              1.0       1.0000             1.0
+14     ton  HHO   flip        0.0002              1.0       1.0000             1.0
+15     ton  HHO   rand        0.0019              1.0       0.8866             1.0
+16     ton  SCA   flip        0.0020              1.0       1.0000             1.0
+17     ton  SCA   rand        0.0005              1.0       1.0000             1.0
+18     ton  WOA   flip        0.0012              1.0       1.0000             1.0
+19     ton  WOA   rand        0.0026              1.0       1.0000             1.0
+20    unsw  AOA   flip       -0.0035              1.0       1.0000             1.0
+21    unsw  AOA   rand        0.0074              1.0       1.0000             1.0
+22    unsw  GWO   flip        0.0029              1.0       1.0000             1.0
+23    unsw  GWO   rand        0.0003              1.0       1.0000             1.0
+24    unsw  HHO   flip        0.0059              1.0       1.0000             1.0
+25    unsw  HHO   rand       -0.0119              1.0       0.8795             1.0
+26    unsw  SCA   flip        0.0062              1.0       1.0000             1.0
+27    unsw  SCA   rand        0.0079              1.0       1.0000             1.0
+28    unsw  WOA   flip       -0.0018              1.0       1.0000             1.0
+29    unsw  WOA   rand       -0.0039              1.0       1.0000             1.0
+
+### standard-encoding means
+dataset     cic     ton    unsw  cic_old  ton_old  unsw_old
+algo                                                       
+AOA      0.5544  0.8830  0.4668   0.5536   0.8822    0.4679
+BPSO     0.5636  0.8844  0.4518   0.5627   0.8844    0.4528
+DE       0.5642  0.8843  0.4477   0.5636   0.8843    0.4477
+GA       0.5649  0.8879  0.4484   0.5638   0.8861    0.4491
+GWO      0.5621  0.8858  0.4614   0.5615   0.8854    0.4607
+HHO      0.5597  0.8827  0.4337   0.5593   0.8827    0.4340
+PSO      0.5627  0.8865  0.4362   0.5625   0.8848    0.4360
+RS       0.5607  0.8862  0.4544   0.5603   0.8861    0.4546
+RS-p12   0.5315  0.8751  0.4619   0.5316   0.8749    0.4621
+RS-p25   0.5448  0.8825  0.4551   0.5441   0.8818    0.4578
+SCA      0.5487  0.8832  0.4620   0.5464   0.8832    0.4636
+WOA      0.5639  0.8844  0.4414   0.5635   0.8835    0.4410
+dataset
+cic     0.5682
+ton     0.8783
+unsw    0.4230
+Name: full_f1, dtype: float64
+
+### stage6_uci_across
+         algo versus  frac_std  frac_other  frac_gap  frac_min  frac_max  frac_pos  frac_sig_pos  frac_sig_neg  p_frac  macro_f1_std  macro_f1_other  macro_f1_gap  macro_f1_min  macro_f1_max  macro_f1_pos  macro_f1_sig_pos  macro_f1_sig_neg  p_macro_f1  p_frac_holm  p_macro_f1_holm
+0         AOA   flip    0.1813      0.5329    0.3517    0.1725    0.5861        13            13             0  0.0002        0.7251          0.7252        0.0001       -0.0737        0.0335             8                 2                 1      0.4548       0.0073              1.0
+1         AOA   rand    0.1813      0.3881    0.2068    0.1190    0.3172        13            13             0  0.0002        0.7251          0.7245       -0.0006       -0.0474        0.0279             9                 1                 1      0.6355       0.0073              1.0
+2     BAOA-S1   flip    0.5293      0.3812   -0.1481   -0.1867   -0.0767         0             0            12  0.0002        0.7244          0.7233       -0.0011       -0.0123        0.0088             7                 0                 0      0.7354       0.0073              1.0
+3     BAOA-S1   rand    0.5293      0.4581   -0.0712   -0.0897   -0.0448         0             0             8  0.0002        0.7244          0.7256        0.0012       -0.0097        0.0094             6                 0                 0      0.6848       0.0073              1.0
+4   BAOA-S1LF   flip    0.5484      0.3607   -0.1877   -0.2363   -0.0943         0             0            13  0.0002        0.7222          0.7272        0.0049       -0.0138        0.0290             8                 0                 0      0.4548       0.0073              1.0
+5   BAOA-S1LF   rand    0.5484      0.4512   -0.0973   -0.1491   -0.0457         0             0            10  0.0002        0.7222          0.7212       -0.0010       -0.0260        0.0178             6                 0                 0      0.9460       0.0073              1.0
+6     BHHO-S1   flip    0.4604      0.2352   -0.2252   -0.3693   -0.0706         0             0            12  0.0002        0.7312          0.7310       -0.0002       -0.0433        0.0524             5                 1                 0      0.6848       0.0073              1.0
+7     BHHO-S1   rand    0.4604      0.4266   -0.0338   -0.2355    0.1987         5             2             2  0.4143        0.7312          0.7257       -0.0055       -0.0210        0.0091             5                 0                 1      0.1465       1.0000              1.0
+8        BPSO   flip    0.3402      0.3436    0.0035   -0.0172    0.0294         8             0             0  0.4548        0.7363          0.7325       -0.0038       -0.0215        0.0135             4                 0                 0      0.1465       1.0000              1.0
+9        BPSO   rand    0.3402      0.3396   -0.0006   -0.0167    0.0284         6             0             0  0.6355        0.7363          0.7350       -0.0013       -0.0150        0.0147             4                 0                 0      0.3757       1.0000              1.0
+10         DE   flip    0.3767      0.3774    0.0007   -0.0176    0.0231         7             0             0  0.8394        0.7327          0.7344        0.0017       -0.0103        0.0118            10                 0                 0      0.2439       1.0000              1.0
+11         DE   rand    0.3767      0.3761   -0.0007   -0.0190    0.0122         8             0             0  0.7354        0.7327          0.7339        0.0012       -0.0139        0.0121             9                 0                 0      0.3757       1.0000              1.0
+12         GA   flip    0.3268      0.3280    0.0012   -0.0196    0.0238         6             0             0  0.7869        0.7361          0.7384        0.0023       -0.0119        0.0145             8                 0                 0      0.3396       1.0000              1.0
+13         GA   rand    0.3268      0.3310    0.0043   -0.0111    0.0543         8             0             0  0.6355        0.7361          0.7352       -0.0009       -0.0137        0.0118             6                 0                 0      0.5879       1.0000              1.0
+14        GWO   flip    0.2387      0.4952    0.2565    0.1333    0.4312        13            13             0  0.0002        0.7368          0.7294       -0.0074       -0.0800        0.0262             6                 1                 2      0.7354       0.0073              1.0
+15        GWO   rand    0.2387      0.3762    0.1374    0.0656    0.2458        13            11             0  0.0002        0.7368          0.7327       -0.0041       -0.0564        0.0178             7                 0                 1      1.0000       0.0073              1.0
+16        HHO   flip    0.3536      0.4295    0.0758    0.0187    0.1304        13             1             0  0.0002        0.7213          0.7218        0.0005       -0.0225        0.0253             7                 0                 0      0.6848       0.0073              1.0
+17        HHO   rand    0.3536      0.4548    0.1012   -0.0820    0.2827        12             4             0  0.0061        0.7213          0.7178       -0.0035       -0.0423        0.0112             7                 0                 0      1.0000       0.0732              1.0
+18        PSO   flip    0.3922      0.3963    0.0041   -0.0167    0.0245         8             0             0  0.3396        0.7238          0.7238        0.0000       -0.0173        0.0203             6                 0                 0      0.8394       1.0000              1.0
+19        PSO   rand    0.3922      0.3969    0.0047   -0.0093    0.0441         6             0             0  0.4143        0.7238          0.7247        0.0010       -0.0053        0.0165             6                 0                 0      0.9460       1.0000              1.0
+20   QBHHO-Q4   flip    0.1901      0.5811    0.3910    0.2505    0.6056        13            13             0  0.0002        0.7369          0.7283       -0.0086       -0.1067        0.0340             8                 2                 2      1.0000       0.0073              1.0
+21   QBHHO-Q4   rand    0.1901      0.4282    0.2381    0.0905    0.4111        13            13             0  0.0002        0.7369          0.7258       -0.0111       -0.0909        0.0316             9                 1                 2      1.0000       0.0073              1.0
+22        SCA   flip    0.1699      0.6449    0.4750    0.3225    0.6750        13            13             0  0.0002        0.7281          0.7267       -0.0014       -0.0918        0.0477            10                 3                 3      0.5417       0.0073              1.0
+23        SCA   rand    0.1699      0.4356    0.2657    0.1647    0.4122        13            13             0  0.0002        0.7281          0.7217       -0.0064       -0.0826        0.0204             9                 0                 1      0.6848       0.0073              1.0
+24        WOA   flip    0.3621      0.3523   -0.0098   -0.0514    0.0867         3             0             0  0.1677        0.7218          0.7205       -0.0014       -0.0175        0.0102             7                 0                 0      0.7354       1.0000              1.0
+25        WOA   rand    0.3621      0.4512    0.0891   -0.2393    0.3580        10             4             1  0.0574        0.7218          0.7230        0.0012       -0.0205        0.0166             9                 0                 0      0.4548       0.6311              1.0
+26      bGWO1   flip    0.6065      0.2048   -0.4016   -0.5842   -0.2510         0             0            13  0.0002        0.7250          0.7278        0.0028       -0.0478        0.0665             5                 2                 3      0.9460       0.0073              1.0
+27      bGWO1   rand    0.6065      0.4135   -0.1930   -0.2691   -0.1044         0             0            13  0.0002        0.7250          0.7243       -0.0007       -0.0213        0.0251             5                 0                 1      0.5879       0.0073              1.0
+28      bGWO2   flip    0.2171      0.4189    0.2018    0.0490    0.4728        13            12             0  0.0002        0.7361          0.7260       -0.0101       -0.0709        0.0371             7                 1                 2      0.5879       0.0073              1.0
+29      bGWO2   rand    0.2171      0.3310    0.1139    0.0255    0.2689        13             9             0  0.0002        0.7361          0.7309       -0.0052       -0.0491        0.0253             6                 1                 1      0.6848       0.0073              1.0
+
+### stage6_uci_vs_rs
+         algo  macro_f1  minus_RS  wins       p  p_holm  sig_better  sig_worse
+0         AOA    0.7251    0.0018     4  0.5417  1.0000           2          1
+1     BAOA-S1    0.7244    0.0010     6  0.8394  1.0000           0          0
+2   BAOA-S1LF    0.7222   -0.0011     7  0.6848  1.0000           0          0
+3     BHHO-S1    0.7312    0.0079     8  0.0574  0.8032           1          0
+4        BPSO    0.7363    0.0129     9  0.0327  0.4907           2          0
+5          DE    0.7327    0.0094     9  0.0574  0.8032           1          0
+6          GA    0.7361    0.0128     7  0.1677  1.0000           3          0
+7         GWO    0.7368    0.0134     7  0.4548  1.0000           2          0
+8         HHO    0.7213   -0.0020     4  0.1465  1.0000           0          0
+9         PSO    0.7238    0.0004     5  0.8394  1.0000           0          0
+10   QBHHO-Q4    0.7369    0.0135     5  0.8394  1.0000           2          0
+11        SCA    0.7281    0.0048     4  0.6848  1.0000           2          1
+12        WOA    0.7218   -0.0015     4  0.4143  1.0000           0          0
+13      bGWO1    0.7250    0.0016     8  0.5417  1.0000           0          0
+14      bGWO2    0.7361    0.0128     6  0.5879  1.0000           2          1
+               all  macro_f1
+dataset                     
+arrhythmia   0.233     0.257
+dermatology  0.955     0.930
+hillvalley   0.513     0.517
+ionosphere   0.775     0.819
+landsat      0.830     0.827
+libras       0.613     0.620
+musk1        0.826     0.836
+semeion      0.847     0.829
+sonar        0.764     0.774
+soybean      0.771     0.755
+splice       0.689     0.733
+wdbc         0.956     0.949
+wpbc         0.560     0.558
